@@ -1,0 +1,759 @@
+"pls_select_language" = "សូមជ្រើសរើសភាសា";
+"deposit_method" = "Deposit Methods";
+"contact_info" = "Contact Information";
+"game_platform" = "Gaming Platform";
+"license" = "License";
+"high_quality_service" = "សេវាកម្មល្អឥតខ្ចោះ";
+"privacy_&_confiden" = "Privacy and Confidentiality";
+"protect_acc_privacy" = "Protect Account Privacy";
+"encryp_&_anti" = "Encryption and Anti-Theft";
+"quick_deposit_&_withdraw" = "Quick Deposit and Withdrawal";
+"simple_&_fast_depo_method" = "Simple and Fast Deposit Methods";
+"customer_service_24/7" = "24/7 Online Customer Service";
+"professional_&_att_service" = "Professional and Attentive Services";
+"average_deposit_time" = "Average Deposit Time";
+"partnerd_pay_platform" = "Partnered Payment Platforms";
+"average_with_time" = "Average Withdrawal Time";
+"partner_game_platform" = "Partnered Gaming Platforms";
+"60s" = "60 Seconds";
+"56s" = "56 Number";
+"70s" = "70 Seconds";
+"20s" = "20 Number";
+"kk_casino" = "ទំព័រដើម";//"KK Casino";
+//
+"logoTitle" =       "LOGOHERE";
+/***tabbar***/
+"tab_home" =                        "ទំព័រដើម";
+"tab_rolling" =                     "កំពុងបង្វិល";
+"tab_recharge" =                    "ដាក់ប្រាក់";
+"tab_customer_service" =            "សេវាកម្ម";
+"tab_member_center" =               "សមាជិក";
+"tab_activity" =                    "ព្រឹត្តិការណ៍ផ្សេងៗ";
+"tab_events" = "ប្រូម៉ូសិន";
+
+"contact_service" =                "អ្នកអាចទាក់ទងសេវាបម្រើអតិថិជន ដូចតទៅ";
+"app_does_not_exist" =             "កម្មវិធីនេះមិនត្រូវបានស្វែងរកទេ";
+"loading_in"=                      "កំពុងផ្ទុក...";
+"loading"=                         "កំពុងផ្ទុក...";
+"new_version_update" =             "ការអាប់ដេតទាមទារសម្រាប់កំណែថ្មី។ បញ្ជាក់ការទាញយក?";
+"no_bank_card_info" ="សមាជិកជាទីគោរព ការបញ្ចូលទឹកប្រាក់ក្នុងប័ណ្ណធនាគារតាមអ៊ីនធឺណិតត្រូវបានបិទជាបណ្តោះអាសន្ន សូមទាក់ទងផ្នែកបម្រើអតិថិជនដើម្បីបញ្ចូលទឹកប្រាក់.";
+
+
+"all_day" =                                     "ទាំងអស់";
+"today" =                                       "ថ្ងៃនេះ";
+"yesterday" =                                   "ម្សិលមិញ";
+"three_days"=                                   "បីថ្ងៃ";
+"nearly_seven_days" =                           "សប្តាហ៍កន្លងមក";
+"within_a_month" =                              "ខែកន្លងមក";
+
+"bank_card"=                                    "ប័ណ្ណ​ធនាគារ";
+"bank_card1"=                                   "ប័ណ្ណ​ធនាគារ";
+"alipay" =                                      "អាលីផេ";
+"weChat" =                                      "វីឆាត";
+
+"online_service" =                             "សេវាបម្រើអតិថិជន";
+"signIn" =                          "ចូល";
+"login" =                           "ចូល";
+"login_in" =                        "ចូល";
+"register" =                        "ចុះឈ្មោះ";
+"more" =                            "ច្រើនទៀត";
+"confirm_log_out" =                 "បញ្ជាក់ចូល?";
+"confirm" =                         "បញ្ជាក់";
+"confirm2" =                         "បញ្ជាក់";
+"no_more_reminders" =                "Reminders never";
+"userName"=                         "ឈ្មោះអ្នកប្រើប្រាស់";
+"password"=                         "ពាក្យសម្ងាត់";
+"confirm_passwrod"=                 "បញ្ជាក់ពាក្យសម្ងាត់";
+"phoneNumber"=                      "លេខទូរសព្ទ";
+"register_success" =                "ការចុះឈ្មោះជោគជ័យ";
+"please" =                          "សូមមេត្តា";
+"send_smsCode"=                     "ផ្ញើ";
+"resend_smsCode"=                     "Resend";
+"confirm_register" =                "ចុះឈ្មោះឥឡូវនេះ";
+"save_userName"=                    "រក្សាទុកអ្នកប្រើប្រាស់";
+"register_now" =                    "ចុះឈ្មោះឥឡូវនេះ";
+"forget_the_password" =             "ភ្លេចពាក្យសម្ងាត់?";
+"cancel"=                           "បោះបង់";
+"partner"=                           "ដៃគូ";
+
+
+"userNamePlaceholder"=                      "ឈ្មោះអ្នកប្រើប្រាស់ ត្រូវតែជាលេខ ឬអក្សរដែលមាន ៦-១៥តួ";
+"passwordPlaceholder"=                      "ពាក្យសម្ងាត់ ត្រូវតែជាលេខ ឬអក្សរដែលមាន ៦-១៥តួ";
+"confirm_passwrodPlaceholder"=              "សូមបញ្ជាក់ពាក្យសម្ងាត់";
+"phoneNumberPlaceholder"=                   "សូមបញ្ចូលលេខទូរសព្ទដែលត្រឹមត្រូវ";
+"phoneNumberNot0"=                          "លេខទូរស័ព្ទមិនអាចបន្ថែមលេខសូន្យពីមុខទេ";
+"smsCodePlaceholder"=                       "លេខកូដផ្ទៀងផ្ទាត់";
+"please_phoneNumber"=                       "សូមបញ្ចូលលេខទូរសព្ទ";
+"enter_letters_or_numbers" =                "បញ្ចូលលេខ ឬអក្សរដែលមាន ៦-១៥តួ";
+
+//校验提示
+"userName_not_empty_tip"=               "គណនីមិនអាចទទេស្អាតបានឡើយ";
+"userName_is_letterOrNumber_tip"=       "ឈ្មោះអ្នកប្រើប្រាស់ ត្រូវតែជាលេខ ឬអក្សរដែលមាន ៦-១៥តួ";
+"password_not_empty_tip"=               "ពាក្យសម្ងាត់មិនអាចទទេស្អាតបានឡើយ";
+"password_is_letterOrNumber_tip"=       "ពាក្យសម្ងាត់ ត្រូវតែជាលេខ ឬអក្សរដែលមាន ៦-១៥តួ";
+"confirm_password_is_letterOrNumber_tip"=     "បញ្ជាក់ពាក្យសម្ងាត់ត្រូវតែជាលេខ ឬអក្សរដែលមានពី ៦-១៥តួ";
+"confirm_password_not_empty_tip"=           "បញ្ជាក់ពាក្យសម្ងាត់មិនអាចទទេស្អាតបានឡើយ";
+"two_passwords_not_match_tip"=          "ពាក្យសម្ងាត់ដែលបានបញ្ចូល មិនត្រូវគ្នាទេ សូមបញ្ជាក់សាជាថ្មី";
+"原取款密码和新取款密码不能相同" = "ពាក្យសម្ងាត់ដែលបានដកចេញដែលមានគណនីដើមនិងពាក្យសម្ងាត់ដែលថ្មីមិនអាចដូចគ្នាបានទេ";
+"原登录密码和新登录密码不能相同" = "ពាក្យសម្ងាត់ចូលគណនីដែលបានដែលមានគណនីដើមនិងពាក្យសម្ងាត់ចូលគណនីថ្មីមិនអាចដូចគ្នាបានទេ";
+"phone_not_empty_tip"=              "លេខទូរសព្ទមិនអាចទទេស្អាតបានទេ";
+"smsCode_not_empty_tip"=                "លេខកូដផ្ទៀងផ្ទាត់មិនអាចទទេស្អាតបានទេ";
+"please_click_send_smsCode" =               "ចុចផ្ញើពេលក្រោយ";
+"click_get_smsCode"  =                  "s";
+
+
+
+
+"get_smsCode_error" =                     "បរាជ័យក្នុងទទួលលេខកូដផ្ទៀងផ្ទាល់ សូមព្យាយាមម្ដងទៀត";
+"no_internet_connection_error" =          "គ្មានការតភ្ជាប់អ៊ីនធឺណេត";
+"other_device_login_error" =              "គណនីនេះត្រូវបានចូលដោយឧបករណ៍ផ្សេងរួចហើយ សូមព្យាយាមម្ដងទៀត";
+"data_format_error"  =                    "ទម្រង់ទិន្នន័យមានបញ្ហា";
+"data_error" =                            "ទិន្នន័យខុសប្រក្រតី";
+
+
+/*** 首页 ***/
+"WM_live" = "ផ្សាយផ្ទាល់ WM";
+"withdraw_amount_available" =       "ការដកប្រាក់ដែលមានសិទ្ធិ";
+"unfinished_rolling" =              "  ការបង្វិលមិនទាន់ចប់";
+"KK_title" = "KK Casino";
+
+"WM_perfect_live" = "WM";
+"PG_electronic_games" = "PG";
+"CQ9_electronic_games" = "CQ9";
+"pm_entertainment" = "PM";
+"pm_eSports" = "PM eSports";
+"pm_sports" = "PM Sports";
+"SABA_entertainment" = "SABA";
+"SABA_sports" = "SABA Sports";
+"AE_entertainment" = "AE";
+"PG_and_CQ9" = "PG/CQ9";
+"VNC_electronic_games" = "VNM Lottery";
+"VNC_entertainment" = "VNM Lottery";
+"KK_entertainment" = "KK";
+"DMC_electronic_games" = "MYS Lottery
+";
+"DMC_entertainment" = "MYS Lottery
+";
+"DG_entertainment" = "DG";
+"pm_live" = "PM Live";
+"search_game" = "ស្វែងរកហ្គេម";
+"please_enter_the_game_name" = "សូមបញ្ចូលឈ្មោះហ្គេម!";
+"game_is_under_maintenance" = "ហ្គេមកំពុងជួសជុល...";
+"maintenance_time" = "GMT +8";
+"system_maintenance" = "ជួសជុលប្រព័ន្ធ";
+"system_is_under_maintenance" = "ប្រព័ន្ធកំពុងជួសជុល...";
+"baccarat" =    "Baccarat";
+"dragonTiger" = "Dragon Tiger";
+"colordishes" = "Se Die";
+"roulette" =    "Roulette";
+"dice" =        "Sic bo";
+"otherGame" =   "All games";
+
+
+/*** 洗码 ***/
+"wash_code_record" =                    "ព័ត៌មានលម្អិត";
+"my_code_washing" =                     "កម្រៃជើងសាររបស់ខ្ញុំ";
+"receive_code_washing" =                "ដកប្រាក់";
+"game_type" =                           "ប្រភេទហ្គេម";
+"valid_bets" =                          "ការភ្នាល់ត្រឹមត្រូវ";
+"rebate_ratio" =                        "សមាមាត្រការបង្វិលសង";
+"rebate_amount" =                       "ចំនួនទឹកប្រាក់បង្វិលសង";
+"washCode_is_too_small_tip"=            "ដកអប្បបរមា ១.០០";
+
+
+/*** 充值 ***/
+"recharge_amount" =                     "ចំនួនទឹកប្រាក់ដែលត្រូវដាក់";
+"recharge_amount1" =                     "ចំនួនទឹកប្រាក់ដែលត្រូវដាក់";
+"rechargeAmountPlaceholder"=            "បញ្ចូលចំនួនប្រាក់ដែលត្រូវដាក់";
+"receiving_bank_card"=                  "ប័ណ្ណធនាគារ";
+"transfer_method"=                      "វិធីសាស្រ្ត៖";
+"transfer_name"=                        "ឈ្មោះ​គណនី៖";
+"rechargeNamePlaceholder"=              "បញ្ចូលឈ្មោះគណនី";
+"deposit" =                             "ដាក់ប្រាក់";
+"copy" =                                "ថតចម្លង";
+"copy_failed_tip" =                     "ថតចម្លងបានបរាជ័យ";
+"copied_tip" =                          "បានថតចម្លង";
+"submitted_successfully_tip"=           "បានដាក់ស្នើដោយជោគជ័យ";
+"no_receiving_bank_card_tip"=           "ពុំមានប័ណ្ណធនាគារសម្រាប់ទទួលប្រាក់";
+"input_or_select_amount_tip"=           "សូមជ្រើសរើសការបញ្ចូល ឬជ្រើសរើសបរិមាណទឹកប្រាក់";
+"select_receiving_bank_card_tip"=       "ជ្រើសរើសប័ណ្ណធនាគារទទួលប្រាក់";
+"select_transfer_method_tip" =          "សូមជ្រើសរើសវិធីផ្ទេរប្រាក់";
+"enter_remittance_name_tip" =           "បញ្ចូលឈ្មោះអ្នកផ្ញើ";
+"amount_less_than_100_tip" =            "ចំនួនទឹកប្រាក់មិនអាចតិចជាង ១០០ បានទេ";
+"amount_greater_than_50000_tip" =       "ចំនួនទឹកប្រាក់ក្នុង១លើក គឺមិនអាចលើសពី ៥០ ០០០ បានទេ";
+"set_successfully_tip"  =               "កំណត់ដោយជោគជ័យ";
+"enter_card_name_tip"  =                "សូមបញ្ចូលឈ្មោះម្ចាស់ប័ណ្ណ";
+"card_name_too_long_tip"=               "ឈ្មោះម្ចាស់ប័ណ្ណ ច្រើនបំផុតគឺមានជាអក្សរត្រឹម ២០តួ";
+"select_a_bank_tip"=                    "សូមជ្រើសរើសធនាគារ";
+"enter_8-40_digits_bank_card_number_tip"=               "លេខប័ណ្ណត្រូវតែមានចន្លោះពី៨ ទៅ ២០ខ្ទង់";
+"enter_the_account_opening_address_tip"=                 "សូមបញ្ចូលអាសយដ្ឋានបើកគណនី";
+"opening_address_too_long_tip"=                          "អាសយដ្ឋានបើកគណនីវែងពេក សូមបញ្ចូលម្ដងទៀត";
+"no_bank_card_tip"=                                      "គ្មានប័ណ្ណធនាគារ";
+"account_opening_address"   =                            "អាសយដ្ឋានបើកគណនី";
+"add_bank_card" =                                        "បន្ថែមប័ណ្ណធនាគារ";
+"enterYourNamePlaceholder"=                              "សូមបញ្ចូលឈ្មោះរបស់អ្នក";
+"OnceCardNameIsAddedPlaceholder" =                       "ពេលដែលឈ្មោះម្ចាស់ប័ណ្ណត្រូវបានបន្ថែម គឺមិនអាចកែប្រែបានទេ";
+"enterYourBankCardNumberPlaceholder" =                   "សូមបញ្ចូលលេខប័ណ្ណធនាគាររបស់អ្នក។";
+"bank_name"=                                             "ឈ្មោះ​របស់​ធនាគារ៖";
+"select_bank_card"=                                      " សូមជ្រើសរើសធនាគារ";
+"cardholder_name" =                                      "ឈ្មោះម្ចាស់ប័ណ្ណ៖";
+"bank_card_number"=                                      "លេខប័ណ្ណធនាគារ៖";
+"enterBankAddressPlaceholder"=                           "សូមបញ្ចូលអាសយដ្ឋានបើកគណនី";
+"default"=                                               "លំនាំដើម";
+"set_as_default"=                                        "កំណត់ជាលំនាំដើម";
+"offline_bank_card_transfer"=                            "ផ្ទេរទៅប័ណ្ណធនាគារក្រៅប្រព័ន្ធ";
+"bank_card_list"=                                        "បញ្ជីប័ណ្ណធនាគារ";
+"submit_recharge"=                                       "ស្នើ";
+"充值" = "ការទូទាត់ប្រាក់";
+"在线充值" = "ការទូទាត់ប្រាក់តាមអ៊ីនធឺណិត";
+"线下充值" = "ការទូទាត់ប្រាក់តាមផ្លូវការ";
+"充值金额" = "ចំនួនទូទាត់ប្រាក់";
+
+
+/*** 消息 ***/
+"message_center" =                                      "មជ្ឈមណ្ឌលសារ";
+"message_details" =                                      "ព័ត៌មានលម្អិតនៃសារ";
+
+
+/*** 提现记录 ***/
+"withdrawal_record" =                                   "ប្រវត្តិនៃការដកប្រាក់";
+"receiving_card_number" =                               "ប័ណ្ណធនាគារអ្នកទទួលប្រាក់";
+"amount" =                                              "ចំនួនទឹកប្រាក់";
+"withdraw_refund" =                                     "សំណង";
+"query" =                                               "ស្វែងរក";
+"payment_method" =                                      "វិធីសាស្រ្ត";
+"successful_withdrawal" =                               "ដោយជោគជ័យ";
+"status" =                                              "ស្ថានភាព";
+"withdrawal_verification" =                             "កំពុងរង់ចាំ";
+"time" =                                                "ពេលវេលា";
+"withdrawal_failed" =                                   "ការដកប្រាក់បានបរាជ័យ";
+"total_withdraw" =                                      "ការដកប្រាក់សរុប";
+"agent_withdraw" =                                      "ការដកប្រាក់របស់ភ្នាក់ងារ";
+"manual_operation" =                                    "ប្រតិបត្តិការដោយដៃ";
+
+
+
+/*** 个人中心 ***/
+"min_of_turnover"=                                      "ផលចំណូលអប្បបរិមា";
+"apply_for_withdrawal"=                                 "ស្នើ";
+"deposit_type"=                                         "វិធីសាស្រ្ត";
+"balance_summary"=                                      "សង្ខេបសមតុល្យ";
+"account_change_type"=                                  "ព័ត៌មានលម្អិត";
+"reminder_no_original_password"=        "រំឭក៖ ចំពោះការកំណត់ការដកប្រាក់លើកដំបូង មិនទាមទារពាក្យសម្ងាត់នោះទេ";
+"please_set_a_new_login_password"=                      "សូមបញ្ចូលពាក្យសម្ងាត់ថ្មីសម្រាប់ចូល៖";
+"log_out_of_account"=                                   "ចេញ";
+"member_id"=                                            "លេខសម្គាល់សមាជិក";
+"reminder_check_payee_information"=             "រំឭក៖ ពិនិត្យមើលព័ត៌មានអ្នកទទួលប្រាក់ ដើម្បីធានាបាននូវប្រតិបត្តិការដ៏រលូន";
+"cumulative_min_of_turnover"=                                      "ទឹកប្រាក់បង្គរ";
+"turnover_details"=                                     "ប្រវត្តិផលសំណង";
+"please_enter_original_login_password"=                 "សូមបញ្ចូលលេខសម្ងាត់ដើមសម្រាប់ចូល";
+"login_password_modification"=                          "ការកំណត់សម្រាប់ចូល";
+"withdrawal_account"=                                   "គណនីដកប្រាក់៖";
+"go_to_set_transaction_password"=                       "កំណត់ពាក្យសម្ងាត់ប្រតិបត្តិការ";
+"deposit_time"=                                         "ពេលវេលា";
+"deposit_successfully"=                                 "ប្រកបដោយជោគជ័យ";
+"withdrawal_password_setting"=                          "ការកំណត់ការដកប្រាក់";
+"please_enter_the_withdrawal_amount"=                   "សូមបញ្ចូលចំនួនទឹកប្រាក់ដែលត្រូវដក";
+"withdraw"=                                             "ដកប្រាក់";
+"withdrawal_password"=                                  "លេខសម្ងាត់ដកប្រាក់៖";
+"confirm_modification"=                                 "បញ្ជាក់";
+"account_change_amount"=                                "ទឹកប្រាក់";
+"balance_center"=                                       "សមតុល្យ";
+"deposit_declined"=                                     "ត្រូវបានបដិសេធ";
+"payment"=                                              "ការទួទាត់";
+"balance_center1"=                                      "សមតុល្យ";
+"WM"=                                                   "WM";
+"enter_the_6digit_withdrawal_password"=                 "សូមបញ្ចូលពាក្យសម្ងាត់ ៦តួសម្រាប់ដកប្រាក់៖";
+"please_confirm_the_new_login_password"=                "សូមបញ្ជាក់ពាក្យសម្ងាត់ថ្មីសម្រាប់ចូល";
+"withdraw_amount"=                                      "ចំនួនទឹកប្រាក់ដែលត្រូវដក";
+"go_to_add_bank_card"=                                  "បន្ថែមប័ណ្ណធនាគារ";
+"setting"=                                              "ការកំណត់";
+"security_center"=                                      "មជ្ឈមណ្ឌលសន្តិសុខ";
+"deposit_record"=                                       "ប្រវត្តិនៃការដាក់ប្រាក់";
+"please_set_a_new_login_password1"=                      "សូមកំណត់ពាក្យសម្ងាត់ថ្មីសម្រាប់ចូល";
+"category"=                                             "ប្រភេទ";
+"please_confirm_the_new_login_password1"=                "សូមបញ្ជាក់ពាក្យសម្ងាត់សម្រាប់ចូល";
+"please_enter_the_original_login_password"=             "សូមបញ្ចូលពាក្យសម្ងាត់ដើមសម្រាប់ចូល";
+"withdraw_amount_available1"=                           "ចំនួនទឹកប្រាក់ដែលមានសិទ្ធិអាចដកបាន";
+"restore"=                                              "ស្ដារឡើងវិញ";
+"deposit_pending"=                                 "ការផ្ទៀងផ្ទាត់";
+"restore_all_successfully"=                             "ស្ដារឡើងវិញទាំងអស់ប្រកបដោយជោគជ័យ";
+"balance_less_than_1_restore_failed"=              "សមតុល្យតិចជាង ១ ស្ដារឡើងវិញបរាជ័យ";
+"this_information_cannot_be_modified"=                  "ព័ត៌មាននេះមិនអាចកែប្រែបានទេ";
+"binding_first_time_real_name"=        "ការភ្ជាប់លើកដំបូង ឈ្មោះពិតនឹងភ្ជាប់ស្របគ្នា។ ត្រឡប់ទៅកាន់ផ្ទាំងប័ណ្ណធនាគារវិញ?";
+"maximum_amount_can_be_withdrawn"=                     "ចំនួនទឹកប្រាក់អតិបរមាដែលអាចដកបាន";
+"please_enter_an_integer"=                              "សូមបញ្ចូលចំនួនគត់";
+"please_enter_the_correct_amount"=                      "សូមបញ្ចូលចំនួនទឹកប្រាក់ដែលត្រឹមត្រូវ ចំនួនទឹកប្រាក់ត្រូវច្រើនជាង ០";
+"no_withdrawal_account"=                                "ពុំមានគណនីដកប្រាក់ទេ";
+"go_to"=                                                "ត្រឡប់ទៅ";
+"withdrawal_amount_must_fill" =                         "ចំនួនទឹកប្រាក់ដែលត្រូវដក ត្រូវតែបំពេញ";
+"please_select_a_withdrawal_bank_card"=                 "សូមជ្រើសរើសប័ណ្ណធនាគារដែលត្រូវដកប្រាក់";
+"withdrawal_password_must_fill"=                        "ត្រូវបំពេញពាក្យសម្ងាត់សម្រាប់ដកប្រាក់ សូមត្រឡប់ទៅមជ្ឈមណ្ឌលសន្តិសុខ";
+"no_withdraw_amount_available"=                         "ពុំមានទឹកប្រាក់ដែលអាចដកបាន";
+"enter_the_6digit_new_password"=                        "សូមបញ្ចូលពាក្យសម្ងាត់ថ្មី ៦តួ ម្ដងទៀត";
+"agent_center"=                                         "មជ្ឈមណ្ឌលភ្នាក់ងារ";
+
+"please_enter_the_original_withdrawal_password" =       "សូមបញ្ចូលពាក្យសម្ងាត់ដើមសម្រាប់ដកប្រាក់៖";
+"please_set_a_new_withdrawal_password" =                "សូមបញ្ចូលពាក្យសម្ងាត់ថ្មីសម្រាប់ដកប្រាក់៖";
+"please_confirm_the_new_withdrawal_password" =          "សូមបញ្ជាក់ពាក្យសម្ងាត់ថ្មីសម្រាប់ដកប្រាក់៖";
+"please_enter_the_original_password" =       "សូមបញ្ចូលពាក្យសម្ងាត់ដើម";
+"original_password_is_6digit_between_numbers_or_letters"="ពាក្យសម្ងាត់ដើមមាន ៦តួ ជាលេខ ឬជាអក្សរ";
+"new_password_is_6digit_between_numbers_or_letters"="ពាក្យសម្ងាត់ថ្មីមាន ៦តួ ជាលេខ ឬជាអក្សរ";
+"enter_the_letters_or_numbers_of_6-15_digits_of_the_original_password"="បញ្ចូលពាក្យសម្ងាត់ដើម ៦-១៥តួ ជាអក្សរ ឬជាលេខ";
+"enter_the_letters_or_numbers_of_6-15_digits_of_the_new_password"="បញ្ចូលពាក្យសម្ងាត់ថ្មី ៦-១៥តួ ជាអក្សរ ឬជាលេខ";
+"enter_the_letters_or_numbers_of_6-15_digits_of_the_new_password_again"="បញ្ចូលពាក្យសម្ងាត់ថ្មី ៦-១៥តួ ជាអក្សរ ឬជាលេខ";
+"new_login_entered_does_not_match"=                 "ពាក្យសម្ងាត់ចូលថ្មីមិនត្រូវគ្នាទេ សូមបញ្ជាក់សាជាថ្មី";
+"new_password_entered_does_not_match"=              "ពាក្យសម្ងាត់ចូលថ្មីមិនត្រូវគ្នាទេ សូមបញ្ជាក់ដោយប្រុងប្រយ័ត្ន";
+"information_center"=                               "មជ្ឈមណ្ឌលព័ត៌មាន";
+"system_announcement"=                               "សេចក្ដីប្រកាសអំពីប្រព័ន្ធ";
+"password_secure"=                                  "ពាក្យសម្ងាត់មានសុវត្ថិភាព";
+"real_name"=                                        "ឈ្មោះពិត";
+"email_address"=                                    "អាសយដ្ឋានអ៊ីម៉េល";
+"weChat_ID"=                                        "លេខសម្គាល់ WeChat";
+"QQ_ID"=                                            "លេខសម្គាល់ QQ";
+"commission_receive"=                               "កម្រៃជើងសារទទួលបាន";
+"transfer_to_WM"=                                   "ផ្ទេរទៅ WM";
+"restore_all"=                                      "ស្ដារឡើងវិញទាំងអស់";
+"agent_commission"=                                "កម្រៃជើងសារភ្នាក់ងារ";
+"transfer_to_PGCQ9"=                                   "ផ្ទេរចូល PG/CQ9";
+"transfer_out_PGCQ9"=                                   "ផ្ទេរចេញ PG/CQ9";
+"transfer_to_pm_eSports"=                                "ផ្ទេរចូល PM eSports";
+"transfer_out_pm_eSports"=                               "ផ្ទេរចេញ PM eSports";
+"transfer_to_pm_sports"=                                "ផ្ទេរចូល PM Sports";
+"transfer_out_pm_sports"=                               "ផ្ទេរចេញ PM Sports";
+"transfer_to_SABA_sports"=                                "ផ្ទេរចូល SABA Sports";
+"transfer_out_SABA_sports"=                               "ផ្ទេរចេញ SABA Sports";
+"transfer_to_AE"=                                "ផ្ទេរចូល AE";
+"transfer_out_AE"=                               "ផ្ទេរចេញ AE";
+"transfer_to_DMC"=                                "ផ្ទេរចូល MYS Lottery
+";
+"transfer_out_DMC"=                               "ផ្ទេរចេញ MYS Lottery
+";
+"transfer_to_VNC"=                                "ផ្ទេរចូល VNM Lottery";
+"transfer_out_VNC"=                               "ផ្ទេរចេញ VNM Lottery";
+
+"transfer_to_DG"=                                "ផ្ទេរចូល DG Live";
+"transfer_out_DG"=                               "ផ្ទេរចេញ DG Live";
+"transfer_to_pm_Live"=                                "ផ្ទេរចូល PM Live";
+"transfer_out_pm_Live"=                               "ផ្ទេរចេញ PM Live";
+"transfer_to_pm_Lottery"=                                "ផ្ទេរចូល to PM Lottery";
+"transfer_out_pm_Lottery"=                               "ផ្ទេរចេញ out PM Lottery";
+"transfer_to_ag_Live"=                          "ផ្ទេរចូល AG Live";
+"transfer_out_ag_Live"=                          "ផ្ទេរចេញ AG Live";
+"转盘抽奖" = "ការប្រព្រឹត្តបញ្ជាទីពីរ";
+"转盘中奖" = "ការឈ្នះជូនដំណឹងជាក់លាក់";
+"充值送" = "ដាក់ទឹកប្រាក់";
+
+
+"password_modification" =                           "ការកំណត់ពាក្យសម្ងាត់";
+"unverified" =                                      "មិនបានផ្ទៀងផ្ទាត់";
+"bank_card_deposit"=                                "ដាក់ប្រាក់តាមប័ណ្ណធនាគារ";
+"alipay_deposit"=                                   "ដាក់ប្រាក់តាម Alipay";
+"weChat_deposit"=                                   "ដាក់ប្រាក់តាម WeChat";
+"please_enter_your_real_name"=                      "សូមបញ្ចូលឈ្មោះពិតរបស់អ្នក";
+"please_enter_your_email_address"=                  "សូមបញ្ចូលអាសយដ្ឋានអ៊ីម៉េលរបស់អ្នក";
+"please_enter_your_weChat_ID"=                      "សូមបញ្ចូលលេខសម្គាល់ WeChat របស់អ្នក";
+"please_enter_your_QQ_ID"=                          "សូមបញ្ចូលលេខសម្គាល់ QQ របស់អ្នក";
+"please_input_the_correct_email_address"=           "សូមបញ្ចូលអាសយដ្ឋានអ៊ីម៉េលត្រឹមត្រូវរបស់អ្នក";
+"please_input_the_correct_QQ_ID"=                   "សូមបញ្ចូលលេខសម្គាល់ QQ របស់អ្នក";
+"please_input"="សូមបញ្ចូល";
+"save"="រក្សាទុក";
+"please_input_the_correct_wechat"=              "គាំទ្រតែអក្សរ លេខ គំនូសបន្ទាត់ខាងក្រោម ឬសញ្ញាដក ពី ៦-២០តួ ដោយចាប់ផ្ដើមពីអក្សរ";
+"total_deposit"   =                                   "ដាក់ប្រាក់សរុប";
+"agent_deposit"   =                                   "ដាក់ប្រាក់ភ្នាក់ងារ";
+"activity_gift"   =                                   "សកម្មភាពធ្វើអំណោយ";
+"version_number"   =                                   "លេខរៀងកំណែ";
+"活动钱包账变" = "ការផ្លាស់ប្តូរគណនីកាបូបប្រូម៉ូសិន";
+"真人" = "កាស៊ុងពេលនៅ";
+"体育" = "កីឡា";
+"彩票" = "ឆ្នោតខ្មែរ";
+"电竞" = "ការប្រកួតឡើងលើថាក់ថា";
+"真人活动钱包"= "កាបូបប្រូម៉ូសិនផ្សាយផ្ទាល់";
+"体育活动钱包"= "កាបូបប្រូម៉ូសិនការលេងកីឡា";
+"电竞活动钱包"= "កាបូបប្រូម៉ូសិនឆ្នោត";
+"彩票活动钱包"= "កាបូបប្រូម៉ូសិនeSports";
+"剩余流水" = "ចំណុចនៅសល់";
+
+
+
+
+
+/*** 代理中心 ***/
+"minimum_withdraw_1"=                                               "ការដកប្រាក់អប្បបរមា ១.០០";
+"performance_inquiry"=                                              "គុណផល";
+"performance"=                                                      "គុណផល";
+"agent_report"=                                                     "របាយការណ៍ភ្នាក់ងារ";
+"report"=                                                           "របាយការណ៍ភ្នាក់ងារ";
+"agent_introduction"=                                               "សេចក្ដីផ្ដើមអំពីភ្នាក់ងារ";
+"introduction"=                                                     "សេចក្ដីផ្ដើមអំពីភ្នាក់ងារ";
+"without"=                                                          "ដោយគ្មាន";
+"no_promotion_link"=                                                "គ្មានតំណភ្ជាប់ការផ្សព្វផ្សាយ";
+"copy_successfully"=                                                "ថតចម្លងដោយជោគជ័យ";
+"successful_account_opening"=                                       "ការបើកគណនីបានជោគជ័យ";
+"open_an_account_directly"=                                         "ចុះឈ្មោះ";
+"sending"=                                                          "កំពុងបញ្ជូន...";
+"agent_hint"="១. គណនីដែលត្រូវបានបើកដោយជោគជ័យដោយខ្លួនអ្នកនឹងត្រូវបានចងដោយស្វ័យប្រវត្តិជាគណនីក្រៅបណ្តាញរបស់អ្នក។\n
+២. គុណផល៖ ផលរបររបស់អ្នកលេង (បរិមាណផ្ទាល់ដែលមានប្រសិទ្ធភាព) ទោះបីឈ្នះ ឬចាញ់ ក៏កម្រៃជើងត្រូវបានគណនាផ្អែកតាមមូលដ្ឋាននេះ។\n
+៣. នៅក្នុងម៉ូដភ្នាក់ងារកម្រិត៣ អ្នកលេងអាចទទួលបានកម្រៃជើងសារទាំងអស់ពីអ្នកលេងជាកូនក្រុមកម្រិតបី ហើយគុណផលដែលលើសកម្រិត៣ នឹងលែងបង្កើតប្រាក់ចំណួលសម្រាប់ខ្លួនឯងទៀតហើយ។";
+"instructions"=                                                     "សេចក្ដីណែនាំ";
+"agent_opened_account"=                                             "បើកគណនី";
+"my_team"=                                                          "ក្រុមរបស់ខ្ញុំ";
+"total_performance"=                                                "ផលចំណូល";
+"number_of_deposit"=                                                "ដាក់ប្រាក់";
+"directly_under"=                                                   "ដោយផ្ទាល់";
+"number_of_teams"=                                                  "ចំនួនសមាជិក";
+"commission_income"=                                                "កម្រៃជើងសារ";
+"deposit_today"=                                                    "ដាក់ប្រាក់ថ្ងៃនេះ";
+"account"=                                                          "គណនី";
+"receive"=                                                          "ដកប្រាក់";
+"amount_withdraw_available"=                                        "ចំនួនទឹកប្រាក់ដែលមានសិទ្ធិអាចដកបាន៖";
+"number_of_subordinates"=                                           "ចំនួនកូនក្រុម";
+"commission_of_week"=                                               "សប្ដាហ៍កន្លងមក";
+"new_added_today"=                                                  "បានបន្ថែមថ្មីនៅថ្ងៃនេះ";
+"copy_link"=                                                        "ចម្លងតំណភ្ជាប់";
+"number_of_bets"=                                                   "ចំនួនកនៃការភ្នាល់";
+"commission_today"=                                                 "ថ្ងៃនេះ";
+"direct_total_contribution"=                                        "ការរួមចំណែកដោយផ្ទាល់";
+"phone_number_optional"=                                            "លេខទូរសព្ទ (ជម្រើស)";
+"yesterday_commission"=                                             "ម្សិលមិញ";
+"not_directly_under"=                                               "ដោយប្រយោល";
+"link_or_QRCode_your_downline"=                 "ចុះឈ្មោះតាមតំណភ្ជាប់ខាងលើ ឬស្កេន QR កូដ";
+"my_invitation_code"=                                               "លេខកូដអញ្ជើញ៖";
+"3level_agency_mode"=                               "ម៉ូដភ្នាក់ងារកម្រិត៣ ទាំងអ្នកលេង និងភ្នាក់ងារត្រូវបានរួមបញ្ចូលគ្នាមកតែ១";
+"enterMemberAccountNumber"=                                         "សូមបញ្ចូលលេខគណនីសមាជិករបស់អ្នក";
+"total_subsidiary_contribution"=                                    "ការរួមចំណែកសរុប";
+"agency_commission_calculation_method"=                             "លម្អិតកម្រៃជើងសាររបស់ភ្នាក់ងារ៖";
+"this_field_cannot_be_empty"=                                       "ចន្លោះមិនអាចទទេស្អាតបានទេ";
+"open_account"=                                                     "បញ្ជាក់";
+"my_superior_account"=                                              "គណនីមេក្រុម";
+"valid_bets_today"=                                                 "ការភ្នាល់ត្រឹមត្រូវនៅថ្ងៃនេះ";
+"direct_total_performance"=                                         "ផលសំណង";
+"total_number_of_teams"=                                            "ចំនួនក្រុមសរុប";
+"agency_desc" = "១. កម្រៃជើងសារកម្រិត១គឺ %@ ២. កម្រៃជើងសារកម្រិត២គឺ %@ និង ៣. កម្រៃជើងសារកម្រិត៣គឺ %@ នៅក្នុងគុណផលសរុបរបស់អ្នកលេង។ គុណផល៖ កម្រៃជើងសារត្រូវបានគណនាតាមផលរបររបស់អ្នកលេង (ការភ្នាល់ដ៏មានប្រសិទ្ធភាព) ទោះបីឈ្នះ ឬចាញ់។  នៅក្នុងម៉ូដភ្នាក់ងារកម្រិត៣ អ្នកលេងអាចទទួលបានកម្រៃជើងសារទាំងងអស់ពីកូនក្រុមអ្នកលេងកម្រិត៣ប៉ុណ្ណោះ។";
+"contribution_error" = "ការរួមចំណែកមានបញ្ហា";
+"direct_commission" = "កម្រៃជើងសារផ្ទាល់";
+"affiliate_commission" = "កម្រៃជើងសារក្នុងក្រុម";
+"my_rolling" = "ការបង្វិលរបស់ខ្ញុំ";
+
+"5_thousand" = "50,000";
+"8_thousand" = "80,000";
+"10_thousand" = "100,000";
+"15_thousand" = "150,000";
+"20_thousand" = "200,000";
+"28_thousand" = "280,000";
+"30_thousand" = "300,000";
+"45_thousand" = "450,000";
+
+"binding_bank_card" = "ចង";
+
+"task_center" = "មជ្ឈមណ្ឌលបេសកកម្ម";
+"exchange" = "ការបេតបម្តង";
+"earn_points_every_day" = "រកពិន្ទុជារៀងរាល់ថ្ងៃ"; //天天赚积分
+"click_login" = "ចុចដើម្បីចូល"; //点击登录
+"daily_sign_in" = "ការចេញចូលប្រចាំថ្ងៃ";
+"current_points" = "ចំណុចបច្ចុប្បន្ន";
+"sign_in_every_day_to_get_the_chance_of_turntable_lottery" = "ការចុះឈ្មោះប្រចាំថ្ងៃនឹងផ្តល់ឱ្យអ្នកនូវឱកាសដើម្បីឈ្នះការចាប់ឆ្នោតសំណាងនៅលើរង្វាន់";
+"count" = "ដង";
+"day" = "ថ្ងៃ";
+"sign_in" = "ចូល";
+"remaining_raffle_times" = "ចំនួននៃការចាប់ឆ្នោតដែលនៅសល់";
+"task" = "កិច្ចការ";
+"integral" = "ចំនុច";
+"send" = "ផ្ញើរ";
+"received" = "បានទទួល";
+"receive" = "ទទួល";
+"to_finish" = "ទៅបញ្ចប់";
+"successfully_registered" = "ការចុះឈ្មោះជោគជ័យ";
+"bind_bank_card" = "ភ្ជាប់កាតធនាគាររបស់អ្នក";
+"download_app_and_login" = "ទាញយកកម្មវិធីហើយចូល";
+"wechat_circle_of_friends_every_day" = "រង្វង់មិត្តភក្តិ WeChat ប្រចាំថ្ងៃ";
+"send_facebook_every_day" = "ភ្នំពេញប៉ុស្តិ៍ហ្វេសប៊ុកប្រចាំថ្ងៃ";
+"daily_recharge" = "បញ្ចូលទឹកប្រាក់ប្រចាំថ្ងៃ";
+"daily_effective_betting" = "ការភ្នាល់សកម្មប្រចាំថ្ងៃ";
+"daily_platform_online" = "េទិកាប្រចាំថ្ងៃតាមអ៊ិនធឺណេត";
+"promote_friends_to_win_awards" = "លើកកម្ពស់មិត្តភក្តិរបស់អ្នកឱ្យទទួលបានរង្វាន់ធំ";
+"integral_to_be_collected" = "ចំណុចដែលត្រូវប្រមូល";
+"promotion_friend_details" = "ព័ត៌មានលំអិតរបស់មិត្តភក្តិ";
+"total" = "បុកសរុប";
+"friend_name" = "ឈ្មោះរបស់មិត្តភក្តិ";
+"superior_name" = "ឈ្មោះជាន់ខ្ពស់";
+"integral_income" = "រកបានពិន្ទុ";
+"login_to_get_personal_promotion_links" = "ចូលដើម្បីទទួលបានតំណការផ្សព្វផ្សាយផ្ទាល់ខ្លួនរបស់អ្នកបន្ទាប់ពីមិត្តភក្តិរបស់អ្នកចុះឈ្មោះតាមរយៈតំណរបស់អ្នកអ្នកអាចទទួលបានរង្វាន់ដ៏សប្បុរស";
+"instructions2" = "ការពិណ៍នា";
+"registering_users_through_the_above_link_or_scanning_the_code_will_be_regarded_as_your_offline" = "(តាមរយៈតំណភ្ជាប់ខាងលើឬបណ្តេញលេខកូដដើម្បីចុះឈ្មោះអ្នកប្រើប្រាស់ដែលត្រូវបានពិចារណាលើការធ្លាក់ចុះរបស់អ្នក)";
+"persion" = "មនុស្ស";
+"signed_in_today" ="បានចុះហត្ថលេខានៅថ្ងៃនេះ";
+"remaining_draws_have_been_used_up" = "ការគូរដែលនៅសេសសល់ត្រូវបានប្រើ";
+"minute" = "នាទី";
+"kk_national_carnival" = "KK ចម្រៀងជាតិ";
+"integral_detail" = "ព័ត៌មានលម្អិត";
+"integral_redemption" = "ការប្រោសលោះពិន្ទុ";
+"consume_integral" = "ពិន្ទុដែលបានប្រើប្រាស់នៅក្នុងការប្រោសលោះតែមួយ";
+"the_number_of_redemptions_remaining_today" = "ពេលវេលាដែលអាចលោះបាននៅថ្ងៃនេះ：";
+"integral_redemption_instructions" = "1.ចំនួនពិន្ទុដែលបានប្តូរគឺត្រូវបានបញ្ចូលដោយផ្ទាល់ទៅកាបូបកណ្តាល ចំនួនទឹកប្រាក់នៃចំណូលគឺ XXXX ដង \n2, វាអាចត្រូវបានប្ដូរយកសម្រាប់ AAAA ដងក្នុងមួយថ្ងៃ\n3. ពិន្ទុដែលប្រើប្រាស់សម្រាប់ការប្រោសលោះតែមួយគឺ BBBB";
+
+
+"receive_record"= "ទទួលបានពិន្ទុរាល់ថ្ងៃ";
+"usage_record" = "ទទួលកំណត់ត្រា";
+"integral_withdraw" = "ដកចំណុច";
+"condition" = "លក្ខខណ្ឌទី";
+
+"promote_first-level_friends_in_the_last_30_days" = "30 ថ្ងៃចុងក្រោយបានលើកកម្ពស់កំរិតដំបូងនៃកំរិតដំបូង≥XXXX";
+"successfully_shared_Facebook_in_the_last_30_days" = "ថ្មីៗនេះ 30 ថ្ងៃដោយជោគជ័យចែករំលែកដោយជោគជ័យចែករំលែកហ្វេសប៊ុក≥XXXX";
+"successfully_shared_WeChat_Moments_in_the_last_30_days" = "30 ថ្ងៃចុងក្រោយចែករំលែកការចែករំលែកមិត្តភក្តិ WeChat ≥XXXX";
+"available_date" = "កាលបរិច្ឆេទដកប្រាក់";
+"rule" = "ច្បាប់។：";
+"rule_content" ="1,គ្មានលេខកូដចាំបាច់ដើម្បីដកចំនួនពិន្ទុហើយប្រាក់នឹងត្រូវបានផ្តល់ឱ្យដោយផ្ទាល់ទៅកាតធនាគារ\n2,ពីឥណទានដំបូងមានឱកាសដកប្រាក់បានក្នុងរយៈពេល 30 ថ្ងៃ(បន្ទាប់ពីទទួលបានចំនួនទឹកប្រាក់ដំបូងអ្នកអាចទទួលបានបន្ទាប់មួយបន្ទាប់បន្ទាប់ពី 30 ថ្ងៃហើយដូច្នេះនៅលើ)\n3,ដែនកំណត់ខាងលើនៃការដកប្រាក់នីមួយៗគឺ BBBB ដែនកំណត់ខាងក្រោមគឺ AAAA ហើយវាជាចំនួនគត់\n4,ក្នុងរយៈពេល 30 ថ្ងៃចុងក្រោយការលើកកម្ពស់មិត្តភក្តិកម្រិតថ្មី 1 ≥XXXX បើមិនដូច្នេះទេមិនមានដកប្រាក់ទេ\n5,ចំនួននៃការបង្ហោះ Facebook ដែលបានចែករំលែកដែលត្រូវបានពិនិត្យនិងអនុម័តក្នុងរយៈពេល 30 ថ្ងៃចុងក្រោយគឺ ≥YYYY បើមិនដូច្នេះទេវាមិនអាចដកវិញបានទេ។\n6,ចំនួននៃការចែករំលែក WeChat Moments ដែលបានឆ្លងកាត់ការត្រួតពិនិត្យក្នុងរយៈពេល 30 ថ្ងៃចុងក្រោយគឺ ≥ZZZZ បើមិនដូច្នេះទេអ្នកមិនអាចដកប្រាក់ចេញបានទេ។";
+
+"picture" = "រុបផាប";
+"upload" = "ផ្ទុកឡើង";
+"share_upload_instructions_wechat" = "1, សូមទាញយករូបភាពគំរូខាងក្រោមហើយបន្ទាប់មកចែករំលែកវាទៅរង្វង់នៃមិត្តភក្តិរបស់អ្នក, បញ្ចូលរូបភាពរូបថតអេក្រង់នៃការចែករំលែកដោយជោគជ័យទៅរង្វង់មូលរបស់មិត្តភក្តិហើយរង្វាន់នឹងមកដល់ដោយស្វ័យប្រវត្តិបន្ទាប់ពីការត្រួតពិនិត្យបុគ្គលិកនិងការយល់ព្រម
+2, រង្វាន់អាចទទួលបានម្តងក្នុងមួយថ្ងៃ";
+"share_upload_instructions_fackbook" = "1, សូមទាញយករូបភាពគំរូខាងក្រោមហើយបន្ទាប់មកចែករំលែកវាទៅហ្វេសប៊ុកបញ្ចូលរូបភាពរូបថតអេក្រង់នៃការចែករំលែកជោគជ័យទៅហ្វេសប៊ុកហើយរង្វាន់នឹងត្រូវបានទទួលដោយស្វ័យប្រវត្តិបន្ទាប់ពីការត្រួតពិនិត្យបុគ្គលិកនិងការយល់ព្រម
+2, រង្វាន់អាចត្រូវបានប្រមូលម្តងក្នុងមួយថ្ងៃ";
+"download_image_share_them_with_friends" = "ទាញយករូបភាពដើម្បីចែករំលែកជាមួយមិត្តភក្តិ";
+"download_image_share_them_with_fackbook" = "ទាញយករូបភាពដើម្បីចែករំលែកនៅលើហ្វេសប៊ុក";
+"long_press_to_save_the_picture" = "ចុចយូរដើម្បីរក្សាទុករូបភាព";
+"scan_code_identification" = "ស្កេនលេខកូដដើម្បីកំណត់អត្តសញ្ញាណ";
+"sign_up_and_start_earning" = "ការចុះឈ្មោះបានបញ្ចប់ការចាប់ផ្តើមរកលុយ";
+"WeChat_moments_picture_review" ="ការត្រួតពិនិត្យរូបភាពរង្វង់មិត្តភក្តិ";
+"Facebook_moments_Picture_review" ="ការពិនិត្យមើលរូបភាពហ្វេសប៊ុក";
+"download" ="របចាបរេកា";
+"Wechat" = "Wechat ";
+"Facebook" = "Facebook";
+"after_integral" = "ពេលវេលាជាក់លាក់：";
+"saved_successfully" = "បានរក្សាទុកដោយជោគជ័យ";
+"save_failed" = "បានបរាជ័យក្នុងការរក្សាទុក";
+"picture_preview" = "មើលរូបភាពទុកមុន";
+"save_picture" = "保រក្សាទុករូបភាព";
+"save_to_album" = "រក្សាទុកចូលទៅក្នុងអាល់ប៊ុម";
+"luck_draw" = "បោសសំអាត";
+"successfully_registered_to_receive" = "ចុះឈ្មោះដោយជោគជ័យដើម្បីទទួលបាន";
+"bind_bank_card_to_receive" = "ភ្ជាប់កាតធនាគាររបស់អ្នកដើម្បីទទួលបាន";
+"download_app_and_log_in_to_get_it" = "ទាញយកកម្មវិធីហើយចូលដើម្បីទទួលបាន";
+"share_wechat_circle_of_friends_every_day" = "រង្វង់មិត្តភក្តិ WeChat ប្រចាំថ្ងៃ";
+"share_Facebook_every_day" = "ការបង្ហោះតាមហ្វេសប៊ុកប្រចាំថ្ងៃ";
+"receive_daily_recharge" = "បញ្ចូលទឹកប្រាក់ប្រចាំថ្ងៃ";
+"daily_effective_betting_collection" = "ការភ្នាល់សកម្មប្រចាំថ្ងៃ";
+"daily_platform_online_collection" = "ទិកាប្រចាំថ្ងៃតាមអ៊ិនធឺណេត";
+"promote_friends_to_receive" = "លើកកម្ពស់មិត្តភក្តិដើម្បីទទួលបាន";
+"point_withdrawal_Failure_Return" = "ការដកខ្លួនចេញពិន្ទុ";
+"name2" = "ឈ្មោះ";
+"condition_content" = "ខ្លឹមសារលក្ខខណ្ឌ";
+"completion" = "ស្ថានភាពបញ្ចប់";
+"whether_it_meets" = "ពេញចិត្តឬអត់";
+"to_be_uploaded" = "រង់ចាំការផ្ទុកឡើង";
+"to_be_reviewed" = "ដេលមិនតាន់សរមច";
+"adopt" = "បានកន្លងផុតទៅ";
+"refuse" = "បដិសេធ";
+"upload_picture" = "ផ្ទុករូបភាព";
+"select_from_album" = "ជ្រើសរើសពីអាល់ប៊ុម";
+"photograph" = "ថតរូប";
+"cannot_use_camera" = "កាមេរ៉ាមិនអាចត្រូវបានប្រើទេ";
+"allow_access_to_camera" = "សូមអនុញ្ញាតឱ្យចូលប្រើកាមេរ៉ានៅក្នុងកម្មវិធីកំណត់របស់ទូរស័ព្ទ iPhone-FRIONT PRIONINT-CAMARA";
+"unable_to_access_album" = "មិនអាចចូលប្រើអាល់ប៊ុមបានទេ";
+"allow_access_to_photo_albums" = "សូមអនុញ្ញាតឱ្យចូលប្រើអាល់ប៊ុមនៅក្នុងការកំណត់របស់ទូរស័ព្ទ iPhone - ឯកជនភាព - អាល់ប៊ុម";
+"uploading" = "ផ្ទុកឡើង ...";
+"upload_successful" = "ផ្ទុកឡើងដោយជោគជ័យ";
+"level_1_friends" = "មិត្តភក្តិកម្រិត 1";
+"level_2_friends" = "មិត្តភក្តិថ្នាក់ទី 2";
+"level_3_friends" = "មិត្ត 3 មិត្តភក្តិ";
+"level_4_friends" = "កំរិត 4";
+"level_5_friends" = "កំរិត 5";
+"signed_in_today_lucky_draw_chances" = "បានចុះហត្ថលេខានៅថ្ងៃនេះ + ការចាប់រង្វាន់ XXXX ឱកាសចាប់រង្វាន់";
+"no_promotion_friends_yet" = "មិនមានបញ្ជីមិត្តភក្តិទេ។";
+"no_point_data" = "គ្មានទិន្នន័យចំណុច";
+"please_enter_the_correct_withdrawal_amount" = "Please enter the correct withdrawal amount";
+"exchange_succeeded" = "ផ្លាស់ប្តូរដោយជោគជ័យ";
+"transfer_certificate" = "ភស្តុតាងនៃការផ្ទេរ:";
+"transfer_Instructions" = "សូមបង្ហោះរូបថតអេក្រង់នៃប្រតិបត្តិការផ្ទេរជោគជ័យ";
+"transfer_not_img_tips" = "សូម ផ្ទុក អាំងvoice របស់ អ្នក";
+"sports" = "SPORT";
+"live_casino" = "LIVE CASINO";
+"esports" = "ESPORT";
+"lottery" = "LOTTERY";
+"slotgaming" = "SLOTGAMING";
+"fishing" = "FISHING";
+"horse_racing" = "HORSE RACING";
+"cockfight" = "COCKFIGHT";
+"coming_soon" = "Coming Soon";
+"vip" = "VIP";
+"vip_level" = "កម្រិត VIP";
+"vip_promotion" = "តម្លើងឋានៈVIP";
+"promotion_need" = "ត្រូវការតម្លើងតំណែង";
+"relegation_need" = "ត្រូវការទំលាក់តំណែង";
+"turnover" = "ចំណូល";
+"receive_award" = "ទទួលរង្វាន់";
+"received_successfully_need_to_complete" = "ដើម្បីទទួលបានដោយជោគជ័យ អ្នកត្រូវបំពេញ XXXX ដងនៃចំណូល";
+"daily_reward" = "រង្វាន់ប្រចាំថ្ងៃ";
+"promotion_reward" = "រង្វាន់ផ្សព្វផ្សាយ";
+"vip_level_conditions_and_rewards" = "លក្ខខណ្ឌកម្រិត VIP និងរង្វាន់";
+"promotion2" = "តម្លើងតំណែង";
+//"relegation" = "ការទំលាក់តំណែង";
+"promotion" = "Promotion";
+"relegation" = "Relegation";
+"daily" = "ប្រចាំថ្ងៃ";
+"award" = "រង្វាន់";
+//"valid_turnover" = "ការបង្វិលដែលមានសុពលភាព";
+"valid_turnover" = "Valid Turnover";
+"promotion_conditions" = "1. លក្ខខណ្ឌនៃការផ្សព្វផ្សាយ៖ ការប្រមូលចំណូលដែលមានប្រសិទ្ធភាព(រាប់ចាប់ពីការចាប់ផ្តើមអនឡាញ) បំពេញតាមតម្រូវការកម្រិតដែលត្រូវគ្នា ហើយអ្នកអាចដំឡើងបានក្នុងពេលជាក់ស្តែង។";
+"relegation_conditions" ="2. លក្ខខណ្ឌសម្រាប់ការកាត់ចោល៖ បន្ទាប់ពីសមាជិកឈានដល់កម្រិត VIP ជាក់លាក់មួយ ការភ្នាល់ត្រូវបំពេញការផ្ទេរប្រកបដោយប្រសិទ្ធភាពដែលត្រូវការសម្រាប់ការកាត់ចោលរៀងរាល់ 10 ថ្ងៃម្តង។ ប្រសិនបើគាត់ត្រូវបានតម្លើងឋានៈក្នុងអំឡុងពេលនេះ តម្រូវការសម្រាប់ការកាត់ចោលនឹងត្រូវបានគណនាតាមកម្រិតថ្មី";
+"downgrade_criteria" ="3. ការបន្ទាបស្តង់ដារ៖ ការភ្នាល់ក្នុងរយៈពេល 10 ថ្ងៃដោយមិនបានបំពេញការផ្ទេរប្រកបដោយប្រសិទ្ធភាពដែលត្រូវការសម្រាប់ការកាត់ចោលនឹងក្លាយជា VIP1 ដោយផ្ទាល់ ហើយរង្វាន់ប្រចាំថ្ងៃនឹងត្រូវបានអនុវត្តទៅតាមកម្រិតថ្មីបន្ទាប់ពីការទម្លាក់ចំណាត់ថ្នាក់";
+"daily_reward_conditions" = "4. រង្វាន់ប្រចាំថ្ងៃ៖ រង្វាន់ត្រូវបានចែកចាយទៅតាមកម្រិត VIP ហើយអាចទាមទារម្តងក្នុងមួយថ្ងៃ សាច់ប្រាក់អាចដកបានបន្ទាប់ពីបំពេញតម្រូវការចំណូល XXXX ដង។";
+"promotion_reward_conditions" = "5. អាប់ដេតរង្វាន់៖ បន្ទាប់ពីបញ្ចប់ការអាប់ដេតវីអាយភី រង្វាន់មួយដងនឹងត្រូវបានចែកចាយ ហើយសាច់ប្រាក់អាចដកបានបន្ទាប់ពីបំពេញតម្រូវការបង្វិលជុំ ZZZZ";
+"kk_entertainment_conditions" = "6. KK Entertainment រក្សាសិទ្ធិក្នុងការបកស្រាយចុងក្រោយនៃសកម្មភាព VIP";
+
+// MARK: - 我的
+"我的钱包" = "កាបូបរបស់ខ្ញុំ";
+"切换模式" = "របៀបប្តូរ";
+"当前等级" = "កម្រិតបច្ចុប្បន្ន";
+"保级还需流水" = "ការសុវត្ថិភាពត្រូវការទូទាត់ប្រតិបត្តិការ";
+"晋级还需流水" = "ការលេងសម្ភារៈត្រូវបានការទូទាត់ប្រតិបត្តិការ។";
+"第一次设置登录密码时，原密码栏无需填写" = "ពេលកំណត់លេខសំងាត់លើកដំបូង,មិនត្រូវការបំពេញលេខសម្ងាត់ដើមទេ";
+
+// MARK: - 首页
+"未登录" = "មិន​បាន​ចូល​ទេ";
+"维护中" = "ក្នុងការថែទាំ";
+"privacy_security" = "សុវត្ថិភាពបង្កើតវិធីការពារគណនី";
+"protect_account_privacy" = "ការពារគណនីសុវត្ថិភាពបង្កើតវិធីការពារ";
+"优质服务" = "សេវាកម្មប្រសើរ";
+"encryption_anti_theft" = "ការកូដអេក្រង់ប្រើប្រាស់ជាមួយការរក្សាទុក";
+"guaranteed_fund_security" = "ការការពារមុនធានាថ្លៃដើមានសុវត្ថិភាព";
+"fast_deposit_withdrawal" = "ការកម្ចីរហ័សរហូតដល់កាលបរិច្ឆេទ";
+"easy_fast_topUp_deposit" = "ការបង់ប្រាក់ជាងមួយចុងក្រោយដែលងាយស្រួលនិងល្បី";
+"7x24_hours_online_customer_service" = "សេវាកម្មអសិទ្ធភាព២៤ម៉ោង៧ថ្ងៃ";
+"highQuality_professional_services" = "សេវាកម្មគុណភាពល្អមានជម្រើសប្រទានបទបង្ហាញ";
+"60秒" = "៦០វិនាទី";
+"56家" = "៥៦ផ្ទះស្នាក់នៅ";
+"70秒" = "៧០វិនាទី";
+"20家" = "២០ផ្ទះស្នាក់នៅ";
+"average_deposit_time" = "ពេលវេលាដែលផ្ទុកជាមធ្យម";
+"average_withdrawal_time" = "ពេលវេលាទុកដាច់ខាត";
+"cooperative_payment_platform" = "ប្រព័ន្ធទូទាត់ចូលរបស់ក្រុមហ៊ុនផ្សេងៗ";
+"cooperative_gaming_platform" = "ប្រព័ន្ធកម្មវិធីលំដាប់ពិភាក្សា";
+"deposit_method" = "វិធីកាស់ប្រាក់";
+"recharge_method" = "វិធីបញ្ចូលលុយ";
+"contact_information" = "ទំនាក់ទំនង";
+"gaming_platform" = "ប្រព័ន្ធកម្មវិធីលំដាប់";
+"license" = "អាជ្ញាធរគ្រប់គ្រង់";
+
+// MARK: - 客服
+"complaint_dedicated_email" = "ប្រអប់សំបុត្របណ្តឹង：";
+"copy" = "ចម្លង";
+
+// MARK: - 活动
+"长期有效" = "រហូតដល់ថ្ងៃកំណើត";
+"%@ 起" = "ចាប់ផ្តើមពី %@";
+"活动时间" = "រយះពេលការប្រកួតសកម្ម";
+"优惠详情" = "ព័ត៌មានលម្អិតអំពីការផ្សព្វផ្សាយ";
+"真人活动钱包" = "កាបូបនៃប្រាក់ចាក់កូរ៉េ";
+"体育活动钱包" = "កាបូបនៃប្រាក់ផ្សាយកីឡា";
+"电竞活动钱包" = "កាបូបនៃប្រាក់អ៊ីហ្សកីឡា";
+"彩票活动钱包" = "កាបូបនៃប្រាក់ឆ្នោត";
+
+"online_recharge"  = "ការទូទាត់ប្រាក់តាមអ៊ីនធឺណិត";
+"offline_recharge" = "ការទូទាត់ប្រាក់តាមផ្លូវការ";
+"recharge_amount1"  = "ចំនួនទូទាត់ប្រាក់";
+"recharge_title" = "ការទូទាត់ប្រាក់";
+
+// MARK: - Storyborad Localize
+"Bj0-eM-YB7.text" = "លេខគណនីធនាគារ";
+"bank_Card_Number" = "លេខប័ណ្ណធនាគារ៖";
+"done" = "Done";
+"account_login" = "មិនមានអាខោនទេ?";
+"phone_login" = "loginចូលគណនី";
+"no_account" = "loginតាមលេខទូរស៌ព្ទ";
+"enter_verification_code" = "សូមបញ្ចូលលេខកូដផ្ទៀងផ្ទាត់";
+"code" = "លេខកូដផ្ទៀងផ្ទាត់";
+"do_not_add_zero_fist_in_phone_number" = "សូមកុំបន្ថែមលេខ 0 ជាលេខដំបូងនៃលេខទូរស័ព្ទ។";
+"existing_account" = "មានអាខោនរួចហើយ";
+"enter_valid_phone_number" = "សូមបញ្ចូលលេខទូរស័ព្ទត្រឹមត្រូវ។";
+"warm_reminder_registration" = "សំគាល់​ស្លាក​៖ អ្នកអាចចូលទៅកាន់គណនី​តាមលេខកូដផ្ទៀងផ្ទាត់ / លេខកូដពាក្យ​តាមលេខទូរស័ព្ទ / ពាក្យ​តាមគណនី";
+"congratulations_registration_successful" = "អបអរសាទរលោកអ្នក,ការចុះឈ្មោះបានជោគជ័យ";
+"go_to_game" = "ចូលទៅក្នុងហ្គេម";
+"your_account" = "អាខោនរបស់អ្នក";
+"your_phone_number" = "លេខទូរស៌ព្ទរបស់អ្នក";
+"enter_member_account_number" = "សូមបញ្ចូលលេខគណនីសមាជិករបស់អ្នក";
+"lucky_wheel" = "គេងស្គាល់​សម្រាប់​អ្នក​មាន​លេខ​ $888​!";
+"888_waiting" = "$888​ ចាំអ្នកមកទទួលយក!";
+"go_browse_first" = "សូមទិញជាមុនសិន";
+"continue_to_register" = "បន្តការចុះឈ្មោះ";
+// MARK: - 登录
+"验证码发送成功" = "បានផ្ញើរលេខកូដផ្ទៀងផ្ទាត់ដោយជោគជ័យ";
+"发送验证码" = "ផ្ញើរលេខកូដផ្ទៀងផ្ទាត់";
+"秒" = "s";
+"已有账号" = "មានអាខោនរួចហើយ";
+"Login" = "ទៅloginចូលអាខោន";
+"恭喜您，注册成功！" = "អបអរសាទរលោកអ្នក,ការចុះឈ្មោះបានជោគជ័យ";
+"温馨提示：您可以使用手机号验证码/手机号密码/账号密码三种方式登录" = "សំគាល់​ស្លាក​៖ អ្នកអាចចូលទៅកាន់គណនី​តាមលេខកូដផ្ទៀងផ្ទាត់ / លេខកូដពាក្យ​តាមលេខទូរស័ព្ទ / ពាក្យ​តាមគណនី";
+"去游戏" = "ចូលទៅក្នុងហ្គេម";
+"您的账号" = "អាខោនរបស់អ្នក";
+"您的手机号" = "លេខទូរស៌ព្ទរបស់អ្នក";
+"幸运转盘" = "គេងស្គាល់​សម្រាប់​អ្នក​មាន​លេខ​ $888​!";
+"$888等你来拿!" = "$888​ ចាំអ្នកមកទទួលយក!";
+"先去逛逛" = "សូមទិញជាមុនសិន";
+"继续注册" = "បន្តការចុះឈ្មោះ";
+"account_login" = "loginចូលគណនី";
+"手机登录" = "loginតាមលេខទូរស៌ព្ទ";
+"用户名" = "ឈ្មោះអ្នកប្រើប្រាស់";
+"密码" = "ពាក្យសម្ងាត់";
+"login" = "ចូលទៅកាន់គណនី";
+"forgot_password" = "ភ្លេចពាក្យសម្ងាត់?";
+"没有账号？" = "មិនមានអាខោនទេ?";
+"register" = "ទៅចុះឈ្មោះ";
+"电话号码" = "លេខទូរស័ព្ទ";
+"请输入验证码" = "សូមបញ្ចូលលេខកូដផ្ទៀងផ្ទាត់";
+"理解注册" = "យល់ព្រមការចុះឈ្មោះ";
+"注册" = "ចុះឈ្មោះ";
+"验证码" = "លេខកូដផ្ទៀងផ្ទាត់";
+"请输入密码" = "សូមបញ្ចូលពាក្យសម្ងាត់";
+"立即注册" = "ចុះឈ្មោះឥឡូវនេះ";
+"请输入验证码" = "សូមបញ្ចូលលេខកូដផ្ទៀងផ្ទាត់";
+"输入6-15位字母或数字密码" = "បញ្ចូលពាក្យសម្ងាត់លេខកូដឬតួអក្សរ 6-15 តួអក្សរ";
+"请输入正确手机号" = "សូមបញ្ចូលលេខទូរស័ព្ទតាមតម្លៃត្រឹមត្រូវ";
+"手机号首位请勿加0" = "សូមកុំបន្ថែមលេខ 0 ជាលេខដំបូងនៃលេខទូរស័ព្ទ។";
+"mobile_phone_number_format_is_incorrect" = "ទម្រង់​លេខ​ទូរស័ព្ទ​​មិន​ត្រឹមត្រូវ។";
+"verification_code_must_be_6_digits" = "លេខកូដផ្ទៀងផ្ទាត់ត្រូវតែមាន 6 ខ្ទង់";
+"incorrect_format_of_mobile_number" = "ទម្រង់​លេខ​ទូរស័ព្ទ​មិន​ត្រឹមត្រូវ";
+"verification_code_was_sent" = "លេខកូដផ្ទៀងផ្ទាត់ ត្រូវបានផ្ញើចេញហើយ";
+"none" = "គ្មាន";
+"withdraw_reject" = "បដិសេធ";
+"agent_invite_Code"= "បើកគណនីមួយ។";
+"payment_method_type" = "វិធីសាស្រ្ត";
+
+// MARK:  Third Party Games
+"tp_download_app" = "ទាញយក APP";
+"tp_Click_to_download" = "ចុចទីនេះដើម្បីទាញយក";
+"tp_already_downloaded" = "ប្រសិនបើអ្នកបានទាញយកហ្គេមរួចហើយ សូមចូលទៅកាន់កម្មវិធីកុំព្យូទ័រ";
+"tp_Account" = "គណនី";
+"tp_change_game_login_password" = "អ្នកអាចផ្លាស់ប្តូរពាក្យសម្ងាត់ហ្គេមរបស់អ្នកនៅទីនេះ";
+"tp_chang_your_password_first_time_login" = "ផ្លាស់ប្តូរពាក្យសម្ងាត់របស់អ្នកសម្រាប់ការចូលជាលើកដំបូង។";
+"tp_Password" = "ពាក្យសម្ងាត់";
+"tp_change_password" = "ផ្លាស់ប្តូរពាក្យសម្ងាត់";
+"tp_new_password_conditions" = "ពាក្យសម្ងាត់ថ្មីត្រូវតែបំពេញតាមលក្ខខណ្ឌខាងក្រោម
+1. ប្រវែងនៃពាក្យសម្ងាត់គឺ 6-17 តួអក្សរ
+2. មានអក្សរធំ និងអក្សរតូច
+3. មានលេខយ៉ាងតិចមួយ។";
+"tp_new_password_conditions1" = "ប្រវែងនៃពាក្យសម្ងាត់គឺ 6-17 តួអក្សរ";
+"tp_new_password_conditions3" = "មានលេខយ៉ាងតិចមួយ។";
+"tp_score_up" = "បញ្ចូល";
+"tp_transfer_centre_wallet_to_game_wallet" = "សូមចុចទីនេះដើម្បីផ្ទេរសមតុល្យកាបូបដើមទៅកាន់កាបូបហ្គេម";
+"tp_down_score" = "ដកប្រាក់";
+"tp_transfer_game_wallet_to_centre_wallet" = "សូមចុចទីនេះដើម្បីផ្ទេរសមតុល្យកាបូបហ្គេមទៅកាន់កាបូបដើម";
+"tp_please_enter_password" = "សូមបញ្ចូលពាក្យសម្ងាត់";
+"tp_password_not_correct_format" = "ពាក្យ";
+"tp_password_has_been_changed" = "ពាក្យសម្ងាត់របស់អ្នកត្រូវបានប្តូរ";
+"tp_successfully_score_up" = "បញ្ចូលទឹកប្រាក់ដោយជោគជ័យ xxx(ចំនួន) បានផ្ទេរទៅកាបូបហ្គេម";
+"tp_successfully_down_score" = "ការដកប្រាក់ xxx (ចំនួនទឹកប្រាក់) បានផ្ទេរទៅកាបូបហ្គេមដោយជោគជ័យ";
+"tp_balance_insufficient." = "សមតុល្យមិនគ្រប់គ្រាន់ទេ";
+"tp_access_requires_download_3rd_party_app" = "ការចូលប្រើហ្គេមតម្រូវឱ្យទាញយកកម្មវិធីភាគីទីបី";
+"tp_centre_wallet_game_wallet" = "កាបូបកណ្តាល -> កាបូបហ្គេម";
+"tp_game_wallet_centre_wallet" = "កាបូបហ្គេម -> កាបូបកណ្តាល";
+"online_deposit_amount_validation" = "Amount should be between %d-%d";
+
+"please_enter_user_name"=               "សូមបញ្ចូលឈ្មោះអ្នកប្រើប្រាស់";
+"please_enter_sms_code"=                "បញ្ចូលលេខកូដផ្ទៀងផ្ទាត់ SMS";
+"please_enter_sms_code_must_6_digits"=  "លេខ​កូដ​ផ្ទៀងផ្ទាត់​ត្រូវ​តែ​មាន 6 ខ្ទង់";
+"please_enter_phone_number"=            "សូមបញ្ចូលលេខទូរស័ព្ទរបស់អ្នក។";
+"please_enter_correct_phone_number"=    "ទម្រង់លេខទូរសព្ទដៃមិនត្រឹមត្រូវ";
+"remember_password" = "Remember password";

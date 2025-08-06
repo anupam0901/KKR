@@ -1,0 +1,12 @@
+/* 
+  InfoPlist.strings
+  Demo
+
+  Created by lyborey on 12/7/24.
+  
+*/
+"NSPhotoLibraryUsageDescription" = "请允许访问，以便于在K8 casino中访问相册选择照片";
+"NSContactsUsageDescription" = "请允许访问，以便于在K8 casino中访问通讯录";
+"NSPhotoLibraryAddUsageDescription" = "请允许访问，以便于在K8 casino中保存二维码到您的相册";
+"NSMicrophoneUsageDescription" = "请允许访问，以便于在K8 casino中访问麦克风";
+"NSCameraUsageDescription" = "请允许访问，以便于在K8 casino中访问相机拍照";

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>imgCode</key>
+		<integer>1</integer>
+		<key>code</key>
+		<string>zh-Hans</string>
+		<key>iconName</key>
+		<string>home_language_zh</string>
+		<key>title</key>
+		<string>简体中文</string>
+		<key>serverCode</key>
+		<string>zh_CN</string>
+	</dict>
+	<dict>
+		<key>imgCode</key>
+		<integer>2</integer>
+		<key>iconName</key>
+		<string>home_language_en</string>
+		<key>title</key>
+		<string>English</string>
+		<key>code</key>
+		<string>en</string>
+		<key>serverCode</key>
+		<string>en_US</string>
+	</dict>
+	<dict>
+		<key>imgCode</key>
+		<integer>2</integer>
+		<key>iconName</key>
+		<string>home_language_km-KH</string>
+		<key>title</key>
+		<string>កម្ពុជា។</string>
+		<key>code</key>
+		<string>km-KH</string>
+		<key>serverCode</key>
+		<string>km_KH</string>
+	</dict>
+	<dict>
+		<key>imgCode</key>
+		<integer>18</integer>
+		<key>iconName</key>
+		<string>home_language_ms</string>
+		<key>title</key>
+		<string>Malay</string>
+		<key>code</key>
+		<string>ms</string>
+		<key>serverCode</key>
+		<string>as_MY</string>
+	</dict>
+	<dict>
+		<key>imgCode</key>
+		<integer>6</integer>
+		<key>iconName</key>
+		<string>home_language_th</string>
+		<key>title</key>
+		<string>ภาษาไทย</string>
+		<key>code</key>
+		<string>th</string>
+		<key>serverCode</key>
+		<string>th_TH</string>
+	</dict>
+</array>
+</plist>

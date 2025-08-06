@@ -1,0 +1,755 @@
+
+"pls_select_language" = "Sila Pilih Bahasa";
+"deposit_method" = "Deposit Methods";
+"contact_info" = "Contact Information";
+"game_platform" = "Gaming Platform";
+"license" = "License";
+"high_quality_service" = "Perkhidmatan Yang Terbaik";
+"privacy_&_confiden" = "Privacy and Confidentiality";
+"protect_acc_privacy" = "Protect Account Privacy";
+"encryp_&_anti" = "Encryption and Anti-Theft";
+"quick_deposit_&_withdraw" = "Quick Deposit and Withdrawal";
+"simple_&_fast_depo_method" = "Simple and Fast Deposit Methods";
+"customer_service_24/7" = "24/7 Online Customer Service";
+"professional_&_att_service" = "Professional and Attentive Services";
+"average_deposit_time" = "Average Deposit Time";
+"partnerd_pay_platform" = "Partnered Payment Platforms";
+"average_with_time" = "Average Withdrawal Time";
+"partner_game_platform" = "Partnered Gaming Platforms";
+"60s" = "60 Seconds";
+"56s" = "56 Number";
+"70s" = "70 Seconds";
+"20s" = "20 Number";
+"kk_casino" = "Laman Utama";//"KK Casino";
+//
+"logoTitle" =       "LOGOHERE";
+/***tabbar***/
+"tab_home" =                        "Laman Utama";
+"tab_rolling" =                     "Komisen";
+"tab_recharge" =                    "Deposit";
+"tab_customer_service" =            "Perkhidmatan";
+"tab_member_center" =               "Ahli";
+"tab_activity" =                    "Events";
+"tab_events" = "Promosi";
+
+"contact_service" =                "Anda boleh menghubungi perkhidmatan pelanggan dalam talian berikut";
+"app_does_not_exist" =             "App tidak dapat dicari";
+"loading_in"=                      "Sedang dimuatkan...";
+"loading"=                         "Sedang dimuatkan...";
+"new_version_update" =             "Kemas kini diperlukan untuk versi baharu. Sahkan muat turun?";
+"no_bank_card_info" ="Ahli yang dihormati, caj semula kad bank dalam talian ditutup buat sementara waktu, sila hubungi khidmat pelanggan untuk mengecas semula.";
+
+
+"all_day" =                                     "Semua";
+"today" =                                       "Hari Ini";
+"yesterday" =                                   "Semalam";
+"three_days"=                                   "Tiga hari";
+"nearly_seven_days" =                           "Tujuh hari yang lepas";
+"within_a_month" =                              "Dalam satu bulan";
+
+"bank_card"=                                    "Kad bank";
+"bank_card1"=                                   "Akaun Bank";
+"alipay" =                                      "Alipay";
+"weChat" =                                      "WeChat";
+
+"online_service" =                             "Perkhidmatan dalam talian ";
+"signIn" =                          "Log masuk";
+"login" =                           "Log masuk";
+"login_in" =                        "Log masuk";
+"register" =                        "Daftar";
+"more" =                            "Lagi";
+"confirm_log_out" =                 "Sahkan log keluar?";
+"confirm" =                         "Pasti";
+"confirm2" =                         "Pasti";
+"no_more_reminders" =                "Reminders never";
+"userName"=                         "Nama Pengguna";
+"password"=                         "Kata laluan";
+"confirm_passwrod"=                 "Sahkan Kata Laluan";
+"phoneNumber"=                      "Nombor telefon";
+"register_success" =                "Pendaftaran berjaya";
+"please" =                          "Sila";
+"send_smsCode"=                     "Hantar";
+"resend_smsCode"=                     "Resend";
+"confirm_register" =                "Daftar sekarang";
+"save_userName"=                    "Simpan nama pengguna";
+"register_now" =                    "Daftar sekarang";
+"forget_the_password" =             "Lupa kata laluan?";
+"cancel"=                           "Batal";
+"partner"=                           "Rakan kongsi";
+
+"userNamePlaceholder"=                      "Nama pengguna mestilah 6-15 huruf atau nombor";
+"passwordPlaceholder"=                      "Kata laluan mestilah 6-15 digit huruf atau nombor";
+"confirm_passwrodPlaceholder"=              "Sila sahkan kata laluan";
+"phoneNumberPlaceholder"=                   "Sila masukkan nombor telefon yang betul";
+"phoneNumberNot0"=                          "Jangan tambah 0 di awal nombor telefon";
+"smsCodePlaceholder"=                       "Kod pengesahan";
+"please_phoneNumber"=                       "Sila masukkan nombor telefon";
+"enter_letters_or_numbers" =                "Masukkan 6-15 digit huruf atau nombor";
+
+//校验提示
+"userName_not_empty_tip"=               "Akaun tidak boleh kosong";
+"userName_is_letterOrNumber_tip"=       "Nama pengguna mestilah 6-15 huruf atau nombor";
+"password_not_empty_tip"=               "Kata laluan tidak boleh kosong";
+"password_is_letterOrNumber_tip"=       "Kata laluan mestilah 6-15 huruf atau nombor";
+"confirm_password_is_letterOrNumber_tip"=     "Sahkan kata laluan mestilah 6-15 huruf atau nombor";
+"confirm_password_not_empty_tip"=           "Pengesahan kata laluan tidak boleh kosong";
+"two_passwords_not_match_tip"=          "Kata laluan yang dimasukkan tidak sepadan, sila sahkan semula";
+"原取款密码和新取款密码不能相同" = "Kata laluan pengeluaran asal dan kata laluan pengeluaran baru tidak boleh sama.";
+"原登录密码和新登录密码不能相同" = "Kata laluan log masuk asal dan kata laluan log masuk baru tidak boleh sama.";
+"phone_not_empty_tip"=              "Nombor telefon tidak boleh kosong";
+"smsCode_not_empty_tip"=                "Kod pengesahan tidak boleh kosong";
+"please_click_send_smsCode" =               "Klik Hantar semula selepas XX saat";
+"click_get_smsCode"  =                  "s";
+
+
+
+
+"get_smsCode_error" =                     "Gagal mendapatkan kod pengesahan, sila cuba lagi";
+"no_internet_connection_error" =          "Tiada sambungan internet";
+"other_device_login_error" =              "Akaun telah log masuk di peranti lain, sila log masuk semula";
+"data_format_error"  =                    "Format data silap";
+"data_error" =                            "Data tidak normal";
+
+
+/*** 首页 ***/
+"WM_live" = "WM Live";
+"withdraw_amount_available" =       " Amaun Pengeluaran Yang Layak ";
+"unfinished_rolling" =              "  Jumlah Pertaruhan Yang Belum Selesai";
+"KK_title" = "KK Casino";
+
+"WM_perfect_live" = "WM";
+"PG_electronic_games" = "PG";
+"CQ9_electronic_games" = "CQ9";
+"pm_entertainment" = "PM";
+"pm_eSports" = "PM eSports";
+"pm_sports" = "PM Sports";
+"SABA_entertainment" = "SABA";
+"SABA_sports" = "SABA Sports";
+"AE_entertainment" = "AE";
+"PG_and_CQ9" = "PG/CQ9";
+"VNC_electronic_games" = "VNM Lottery";
+"VNC_entertainment" = "VNM Lottery";
+"KK_entertainment" = "KK";
+"DMC_electronic_games" = "MYS Lottery
+";
+"DMC_entertainment" = "MYS Lottery
+";
+"DG_entertainment" = "DG";
+"pm_live" = "PM Live";
+
+"search_game" = "Cari";
+"please_enter_the_game_name" = "Sila masukkan nama permainan!";
+"game_is_under_maintenance" = "Permainan sedang diselenggara…";
+"maintenance_time" = "GMT +8";
+"system_maintenance" = "Penyelenggaraan Sistem";
+"system_is_under_maintenance" = "Sistem sedang diselenggara…";
+"baccarat" =    "Baccarat";
+"dragonTiger" = "Dragon Tiger";
+"colordishes" = "Se Die";
+"roulette" =    "Roulette";
+"dice" =        "Sic bo";
+"otherGame" =   "All games";
+
+
+/*** 洗码 ***/
+"wash_code_record" =                    "Butiran";
+"my_code_washing" =                     "Komisen Saya";
+"receive_code_washing" =                "Pengeluaran";
+"game_type" =                           "Jenis Permainan";
+"valid_bets" =                          "Pertaruhan Yang Sah";
+"rebate_ratio" =                        "Nisbah Rebat";
+"rebate_amount" =                       "Amaun Rebat";
+"washCode_is_too_small_tip"=            "Pengeluaran minimum 1.00";
+
+
+/*** 充值 ***/
+"recharge_amount" =                     "Amaun Deposit";
+"recharge_amount1" =                     "Deposit Amaun";
+"rechargeAmountPlaceholder"=            "Masukkan amaun deposit";
+"receiving_bank_card"=                  "Kad Bank";
+"transfer_method"=                      "Kaedah:";
+"transfer_name"=                        "Nama akaun:";
+"rechargeNamePlaceholder"=              "Masukkan nama akaun";
+"deposit" =                             "Deposit";
+"copy" =                                "Salinan";
+"copy_failed_tip" =                     "Salinan gagal";
+"copied_tip" =                          "disalin";
+"submitted_successfully_tip"=           "Dihantar dengan jayanya";
+"no_receiving_bank_card_tip"=           "Tidak kad bank penerima";
+"input_or_select_amount_tip"=           "Sila pilih masuk amaun atau pilih amaun";
+"select_receiving_bank_card_tip"=       "Pilih kad bank penerima";
+"select_transfer_method_tip" =          "Sila pilih kaedah pengiriman wang";
+"enter_remittance_name_tip" =           "Masukkan nama penghantar";
+"amount_less_than_100_tip" =            "Amaun tidak boleh kurang daripada 100";
+"amount_greater_than_50000_tip" =       "Amaun tidak boleh melebihi 50,000 setiap kali";
+"set_successfully_tip"  =               "Berjaya ditetapkan";
+"enter_card_name_tip"  =                "Sila masukkan nama pemegang kad anda";
+"card_name_too_long_tip"=               "Nama pemegang kad maksimum 40 huruf";
+"select_a_bank_tip"=                    "Sila pilih bank";
+"enter_8-40_digits_bank_card_number_tip"=               "Panjang nombor kad bank mestilah 8-40 digit";
+"enter_the_account_opening_address_tip"=                 "Sila masukkan alamat pembukaan akaun";
+"opening_address_too_long_tip"=                          "Alamat pembukaan akaun terlalu panjang, sila masukkan semula";
+"no_bank_card_tip"=                                      "Tiada kad bank";
+"account_opening_address"   =                            "Alamat pembukaan akaun:";
+"add_bank_card" =                                        "Tambah Kad Bank";
+"enterYourNamePlaceholder"=                              "Sila masukkan nama anda";
+"OnceCardNameIsAddedPlaceholder" =                       "Setelah nama pemegang kad ditambahkan, ia tidak boleh diubah suai";
+"enterYourBankCardNumberPlaceholder" =                   "Sila masukkan nombor kad bank anda";
+"bank_name"=                                             "Nama bank:";
+"select_bank_card"=                                      "Sila pilih bank";
+"cardholder_name" =                                      "Nama pemegang kad:";
+"bank_card_number"=                                      "Nombor kad bank:";
+"enterBankAddressPlaceholder"=                           "Sila masukkan alamat pembukaan akaun";
+"default"=                                               "Lalai";
+"set_as_default"=                                        "Tetapkan sebagai lalai";
+"offline_bank_card_transfer"=                            "pemindahan kad bank luar talian";
+"bank_card_list"=                                        "senarai kad bank";
+"submit_recharge"=                                       "Hantar";
+"充值" = "Isi Nilai";
+"在线充值" = "Isi Nilai Dalam Talian";
+"线下充值" = "Isi Nilai Secara Luring";
+"充值金额" = "Jumlah Nilai yang Diisi";
+
+
+/*** 消息 ***/
+"message_center" =                                      "Pusat Mesej";
+"message_details" =                                      "Butiran mesej";
+
+
+/*** 提现记录 ***/
+"withdrawal_record" =                                   "Rekod Pengeluaran";
+"receiving_card_number" =                               "Kad Bank Penerima";
+"amount" =                                              "Amaun";
+"withdraw_refund" =                                     "Pemulangan bayaran";
+"query" =                                               "Cari";
+"payment_method" =                                      "Kaedah";
+"successful_withdrawal" =                               "Berjaya";
+"status" =                                              "Status";
+"withdrawal_verification" =                             "Dalam semakan";
+"time" =                                                "Masa";
+"withdrawal_failed" =                                   "Pengeluaran gagal";
+"total_withdraw" =                                      "Jumlah pengeluaran";
+"agent_withdraw" =                                      "Pengeluaran agen";
+"manual_operation" =                                    "Operasi manual";
+
+
+
+/*** 个人中心 ***/
+"min_of_turnover"=                                      "Min Perolehan";
+"apply_for_withdrawal"=                                 "Hantar";
+"deposit_type"=                                         "Kaedah";
+"balance_summary"=                                      "Ringkasan Baki";
+"account_change_type"=                                  "Butiran";
+"reminder_no_original_password"=        "Peringatan:Kata Launan Asal Tidah Perlu Diisi Untuk Tetapan Kata Laluan Pertama Kali.";
+"please_set_a_new_login_password"=                      "Sila tetapkan kata laluan log masuk baharu:";
+"log_out_of_account"=                                   "Log keluar";
+"member_id"=                                            "ID ahli:";
+"reminder_check_payee_information"=             "Peringatan: Semak maklumat penerima untuk memastikan transaksi berjalan lancar";
+"cumulative_min_of_turnover"=                                      "Kumulatif";
+"turnover_details"=                                     "Rekod Turnover";
+"please_enter_original_login_password"=                 "Sila masukkan kata laluan log masuk asal:";
+"login_password_modification"=                          "Tetapan Log Masuk";
+"withdrawal_account"=                                   "Akaun pengeluaran:";
+"go_to_set_transaction_password"=                       "Tetapkan Kata Laluan Transaksi";
+"deposit_time"=                                         "Masa";
+"deposit_successfully"=                                 "Berjaya";
+"withdrawal_password_setting"=                          "Tetapan Pengeluaran";
+"please_enter_the_withdrawal_amount"=                   "Sila masukkan amaun pengeluaran";
+"withdraw"=                                             "Pengeluaran";
+"withdrawal_password"=                                  "Kata laluan pengeluaran:";
+"confirm_modification"=                                 "Sahkan";
+"account_change_amount"=                                "Amaun";
+"balance_center"=                                       "Baki";
+"deposit_declined"=                                     "Ditolak";
+"payment"=                                              "Bayaran";
+"balance_center1"=                                      "Baki";
+"WM"=                                                   "WM";
+"enter_the_6digit_withdrawal_password"=                 "Masukkan kata laluan pengeluaran 6 digit";
+"please_confirm_the_new_login_password"=                "Sila sahkan kata laluan log masuk baharu:";
+"withdraw_amount"=                                      "Amaun Pengeluaran";
+"go_to_add_bank_card"=                                  "Tambah Kad Bank";
+"setting"=                                              "Tetapan";
+"security_center"=                                      "Pusat Keselamatan";
+"deposit_record"=                                       "Rekod Deposit";
+"please_set_a_new_login_password1"=                      "Sila tetapkan kata laluan log masuk baharu";
+"category"=                                             "Categori";
+"please_confirm_the_new_login_password1"=                "Sila sahkan kata laluan log masuk baharu";
+"please_enter_the_original_login_password"=             "Sila masukkan kata laluan log masuk asal";
+"withdraw_amount_available1"=                           "Amaun Pengeluaran Yang Layak";
+"restore"=                                              "Pulihkan";
+"deposit_pending"=                                 "Pengesahan";
+"restore_all_successfully"=                             "Berjaya pulihkan semua";
+"balance_less_than_1_restore_failed"=              "Baki Kurang Daripada 1, Pemulihan Gagal";
+"this_information_cannot_be_modified"=                  "Maklumat ini tidak boleh diubah suai";
+"binding_first_time_real_name"=        "Pengikatan kali pertama, nama sebenar akan diikat serentak. Pergi ke halaman kad bank?";
+"maximum_amount_can_be_withdrawn"=                     "Amaun maksimum boleh dikeluarkan";
+"please_enter_an_integer"=                              "Sila masukkan integer";
+"please_enter_the_correct_amount"=                      "Sila masukkan amaun yang betul, amaun mestilah lebih daripada 0";
+"no_withdrawal_account"=                                "Tiada akaun pengeluaran";
+"go_to"=                                                "Pergi ke";
+"withdrawal_amount_must_fill" =                         "Amaun pengeluaran mesti diisi";
+"please_select_a_withdrawal_bank_card"=                 "Sila pilih kad bank pengeluaran";
+"withdrawal_password_must_fill"=                        "Kata laluan pengeluaran mesti diisi, pergi ke pusat keselamatan";
+"no_withdraw_amount_available"=                         "Tiada amaun pengeluaran tersedia";
+"enter_the_6digit_new_password"=                        "Sila masukkan kata laluan baharu 6 digit sekali lagi";
+"agent_center"=                                         "Pusat Ejen";
+
+"please_enter_the_original_withdrawal_password" =       "Sila masukkan kata laluan pengeluaran asal:";
+"please_set_a_new_withdrawal_password" =                "Sila tetapkan kata laluan pengeluaran baharu:";
+"please_confirm_the_new_withdrawal_password" =          "Sila sahkan kata laluan pengeluaran baharu:";
+"please_enter_the_original_password" =       "Masukkan kata laluan asal";
+"original_password_is_6digit_between_numbers_or_letters"="Kata laluan asal ialah 6 digit nombor atau huruf";
+"new_password_is_6digit_between_numbers_or_letters"="Kata laluan baharu ialah 6 digit nombor atau huruf";
+"enter_the_letters_or_numbers_of_6-15_digits_of_the_original_password"="Masukkan huruf atau nombor 6-15 digit kata laluan asal";
+"enter_the_letters_or_numbers_of_6-15_digits_of_the_new_password"="Masukkan huruf atau nombor 6-15 digit kata laluan baharu";
+"enter_the_letters_or_numbers_of_6-15_digits_of_the_new_password_again"="Masukkan huruf atau nombor 6-15 digit kata laluan baharu sekali lagi";
+"new_login_entered_does_not_match"=                 "Kata laluan log masuk baharu tidak sepadan, sila sahkan semula";
+"new_password_entered_does_not_match"=              "Kata laluan baharu yang dimasukkan tidak sepadan, sila sahkan dengan teliti";
+"information_center"=                               "Pusat Maklumat";
+"system_announcement"=                               "Pengumuman Sistem";
+"password_secure"=                                  "Kata Laluan Selamat";
+"real_name"=                                        "Nama sebenar";
+"email_address"=                                    "Alamat emel";
+"weChat_ID"=                                        "WeChat ID";
+"QQ_ID"=                                            "QQ ID";
+"commission_receive"=                               "Komisen diterima";
+"transfer_to_WM"=                                   "Pindahan ke WM";
+"restore_all"=                                      "Pulihkan semua";
+"agent_commission"=                                "Komisen ejen";
+"transfer_to_PGCQ9"=                                   "Pindahan ke PG/CQ9";
+"transfer_out_PGCQ9"=                                   "Pindahan keluar PG/CQ9";
+"transfer_to_pm_eSports"=                                "Pindahan ke PM eSports";
+"transfer_out_pm_eSports"=                               "Pindahan keluar PM eSports";
+"transfer_to_pm_sports"=                                "Pindahan ke PM Sports";
+"transfer_out_pm_sports"=                               "Pindahan keluar PM Sports";
+"transfer_to_SABA_sports"=                                "Pindahan ke SABA Sports";
+"transfer_out_SABA_sports"=                               "Pindahan keluar SABA Sports";
+"transfer_to_AE"=                                "Pindahan ke AE";
+"transfer_out_AE"=                               "Pindahan keluar AE";
+"transfer_to_DMC"=                                "Pindahan ke MYS Lottery
+";
+"transfer_out_DMC"=                               "Pindahan keluar MYS Lottery
+";
+"transfer_to_VNC"=                                "Pindahan ke VNM Lottery";
+"transfer_out_VNC"=                               "Pindahan keluar VNM Lottery";
+
+"transfer_to_DG"=                                "Pindahan ke DG Live";
+"transfer_out_DG"=                               "Pindahan keluar DG Live";
+"transfer_to_pm_Live"=                                "Pindahan ke PM Live";
+"transfer_out_pm_Live"=                               "Pindahan keluar PM Live";
+"transfer_to_pm_Lottery"=                                "Pindahan ke PM Lottery";
+"transfer_out_pm_Lottery"=                               "Pindahan keluar PM Lottery";
+"transfer_to_ag_Live"=                          "Pindahan ke AG Live";
+"transfer_out_ag_Live"=                          "Pindahan keluar AG Live";
+"转盘抽奖" = "Undian putar roda";
+"转盘中奖" = "Menang dalam putaran roda";
+"充值送" = "Recharge  giveaway";
+
+
+"password_modification" =                           "Tetapan Kata Laluan";
+"unverified" =                                      "Tidak disahkan";
+"bank_card_deposit"=                                "Deposit kad bank";
+"alipay_deposit"=                                   "Deposit Alipay";
+"weChat_deposit"=                                   "Deposit WeChat";
+"please_enter_your_real_name"=                      "Sila masukkan nama benar anda";
+"please_enter_your_email_address"=                  "Sila masukkan alamat e-mel anda";
+"please_enter_your_weChat_ID"=                      "Sila masukkan ID WeChat anda";
+"please_enter_your_QQ_ID"=                          "Sila masukkan ID QQ anda";
+"please_input_the_correct_email_address"=           "Sila masukkan alamat e-mel yang betul";
+"please_input_the_correct_QQ_ID"=                   "Sila masukkan ID QQ yang betul";
+"please_input"="Sila masukkan";
+"save"="Simpan";
+"please_input_the_correct_wechat"=              "Hanya menyokong 6-20 huruf, nombor, garis bawah atau tanda tolak, bermula dengan huruf";
+"total_deposit"   =                                   "Jumlah Deposit";
+"agent_deposit"   =                                   "Deposit Agen";
+"activity_gift"   =                                   "Hadiah aktiviti";
+"version_number"   =                                   "Versi No.";
+"活动钱包账变" = "Transaksi Dompet";
+"真人" = "Kasino Langsung";
+"体育" = "Sukan";
+"彩票" = "Loteri";
+"电竞" = "Esukan";
+"真人活动钱包" = "Dompet Kasino Langsung";
+"体育活动钱包" = "Dompet Sukan";
+"电竞活动钱包" = "Dompet Esukan";
+"彩票活动钱包" = "Dompet Loteri";
+"剩余流水" = "Sisa Perolehan";
+
+
+
+/*** 代理中心 ***/
+"minimum_withdraw_1"=                                               "Pengeluaran minimum 1.00";
+"performance_inquiry"=                                              "Prestasi";
+"performance"=                                                      "Prestasi";
+"agent_report"=                                                     "Laporan";
+"report"=                                                           "Laporan";
+"agent_introduction"=                                               "Pengenalan";
+"introduction"=                                                     "Pengenalan";
+"without"=                                                          "Tanpa";
+"no_promotion_link"=                                                "Tiada pautan promosi";
+"copy_successfully"=                                                "Berjaya menyalin";
+"successful_account_opening"=                                       "Berjaya membuka akaun";
+"open_an_account_directly"=                                         "Daftar";
+"sending"=                                                          "Menghantar…";
+"agent_hint"="1. Akaun yang telah berjaya dibuka oleh anda sendiri akan diikat secara automatik sebagai akaun luar talian anda. \n2. Prestasi: Putaran pemain (jumlah pertaruhan berkesan), tanpa mengira menang atau kalah, komisen dikira berdasarkan ini. \n3. Dalam mod agensi peringkat ketiga, pemain boleh menerima semua komisen daripada pemain peringkat ketiga bawahan, dan prestasi yang melebihi tahap ketiga tidak lagi menjana pendapatan untuk diri mereka sendiri.";
+"instructions"=                                                     "Arahan";
+"agent_opened_account"=                                             "Buka akaun";
+"my_team"=                                                          "Pasukan saya";
+"total_performance"=                                                "Perolehan";
+"number_of_deposit"=                                                "Deposit";
+"directly_under"=                                                   "Langsung";
+"number_of_teams"=                                                  "Bilangan Ahli";
+"commission_income"=                                                "Komisen";
+"deposit_today"=                                                    "Deposit Hari Ini";
+"account"=                                                          "Akaun";
+"receive"=                                                          "Pengeluaran";
+"amount_withdraw_available"=                                        "Amaun Pengeluaran Layak：";
+"number_of_subordinates"=                                           "Jumlah Ahli Direct";
+"commission_of_week"=                                               "Komisen minggu ini";
+"new_added_today"=                                                  "Ahli Baru Hari Ini";
+"copy_link"=                                                        "Salin pautan";
+"number_of_bets"=                                                   "Bilangan Bertaruh";
+"commission_today"=                                                 "Komisen HariIni";
+"direct_total_contribution"=                                        "Sumbangan Langsung";
+"phone_number_optional"=                                            "Nombor telefon (pilihan)";
+"yesterday_commission"=                                             "Komisen Semalam";
+"not_directly_under"=                                               "Tidak Langsung";
+"link_or_QRCode_your_downline"=                 "*Daftar dengan pautan di atas atau imbas kod QR";
+"my_invitation_code"=                                               "Kod Jemputan:";
+"3level_agency_mode"=                               "Mod agensi peringkat 3, kedua-dua pemain dan ejen disepadukan ke dalam 1";
+"enterMemberAccountNumber"=                                         "Sila masukkan nombor akaun ahli anda";
+"total_subsidiary_contribution"=                                    "Jumlah Sumbangan";
+"agency_commission_calculation_method"=                             "Pecahan Komisen Ejen：";
+"this_field_cannot_be_empty"=                                       "Ruangan ini tidak boleh kosong";
+"open_account"=                                                     "Sahkan";
+"my_superior_account"=                                              "Akaun atasan:";
+"valid_bets_today"=                                                 "Pertaruhan Yang Sah Hari Ini";
+"direct_total_performance"=                                         "Perolehan";
+"total_number_of_teams"=                                            "Jumlah Ahli Pasukan";
+"agency_desc" = "1. Komisen peringkat 1 ialah %@, komisen peringkat ke-2 ialah %@ , dan komisen peringkat ke-3 ialah %@ daripada jumlah prestasi pemain. \n2. Prestasi: komisen dikira berdasarkan putaran pemain (taruhan berkesan) tanpa mengira W/L . \n3. Dalam mod agensi peringkat 3, pemain boleh menerima semua komisen daripada pemain peringkat 3 bawahan sahaja.";
+"contribution_error" = "Kesilapan Sumbangan";
+"direct_commission" = "Komisen Langsung";
+"affiliate_commission" = "Komisen ahli gabungan";
+"my_rolling" = "Putaran Saya";
+
+"5_thousand" = "50,000";
+"8_thousand" = "80,000";
+"10_thousand" = "100,000";
+"15_thousand" = "150,000";
+"20_thousand" = "200,000";
+"28_thousand" = "280,000";
+"30_thousand" = "300,000";
+"45_thousand" = "450,000";
+
+"binding_bank_card" = "mengikat";
+
+"task_center" = "Mission Center";
+"exchange" = "Redemption";
+"earn_points_every_day" = "Earn points everyday";
+"click_login" = "Click to login";
+"daily_sign_in" = "Daily Check-In";
+"current_points" = "Current Points";
+"sign_in_every_day_to_get_the_chance_of_turntable_lottery" = "Daily check-in will give you a chance to win a lucky draw on the reels";
+"count" = "times";
+"day" = "days";
+"sign_in" = "Sign in";
+"remaining_raffle_times" = "Remaining draws";
+"task" = "Task";
+"integral" = "Points";
+"send" = "send";
+"received" = "Menerima";
+"receive" = "Receive";
+"to_finish" = "Go to finish";
+"successfully_registered" = "Successful registration";
+"bind_bank_card" = "Bind your bank card";
+"download_app_and_login" = "Download APP and login";
+"wechat_circle_of_friends_every_day" = "Daily WeChat friend circle post";
+"send_facebook_every_day" = "Facebook daily post";
+"daily_recharge" = "Daily Top-up";
+"daily_effective_betting" = "Daily active bets";
+"daily_platform_online" = "Daily Platform Online";
+"promote_friends_to_win_awards" = "Promote your friends to get a big prize";
+"integral_to_be_collected" = "Points to be collected";
+"promotion_friend_details" = "Promoted Friends Detail";
+"total" = "Total";
+"friend_name" = "Friend's name";
+"superior_name" = "Superior name";
+"integral_income" = "Earn Points";
+"login_to_get_personal_promotion_links" = "Login to get your personal promotion link, after your friends register through your link, you can get a generous reward";
+"instructions2" = "Arahan";
+"registering_users_through_the_above_link_or_scanning_the_code_will_be_regarded_as_your_offline" = "(Through the above link or scan the code to register users that is considered your downline)";
+"persion" = "persion";
+"signed_in_today" ="Signed in today";
+"remaining_draws_have_been_used_up" = "Remaining draws have been used up";
+"minute" = "minutes";
+"kk_national_carnival" = "KK National Carnival";
+"integral_detail" = "Points Details";
+"integral_redemption" = "Points Redemption";
+"consume_integral" = "Points consumed in a single redemption";
+"the_number_of_redemptions_remaining_today" = "Remaining redeemable times today：";
+"integral_redemption_instructions" = "1,The amount of points redeemed is added directly to the central wallet, and the amount of turnover is XXXX times\n2,Redeemable AAAA times per day\n3, Points consumed for a single redemption are BBBB";
+
+"receive_record"= "Receive records";
+"usage_record" = "Usage records";
+"integral_withdraw" = "Withdraw points";
+"condition" = "Condition";
+"promote_first-level_friends_in_the_last_30_days" = "In the last 30 days, the promotion of new level 1 friends ≥ XXXX, otherwise no withdrawal allowed";
+"successfully_shared_Facebook_in_the_last_30_days" = "The number of Facebook shares within the last 30 days is ≥XXXX, otherwise, no withdrawal allowed";
+"successfully_shared_WeChat_Moments_in_the_last_30_days" = "The number of WeChat friends who have shared within the last 30 days is ≥ XXXX, otherwise, no withdrawal allowed";
+"available_date" = "Withdrawable date";
+"rule" = "Peraturan";
+"rule_content" ="1、No turnover is needed to withdraw the amount of points, and the money will be deposit directly to the bank card\n2、From the first credit, there is an opportunity to withdraw cash after 30 days (after receiving the first amount, you can receive the next one after 30 days, and so on)\n3、Each withdrawal is capped at BBBB, the lower limit is AAAA, and is a whole number\n4、In the last 30 days, the promotion of new level 1 friends ≥ XXXX, otherwise no withdrawal allowed\n5、The number of Facebook shares within the last 30 days is ≥YYYY, otherwise, no withdrawal allowed\n6、The number of WeChat friends who have shared within the last 30 days is ≥ ZZZZ, otherwise, no withdrawal allowed";
+
+"picture" = "Picture";
+"upload" = "upload";
+
+"share_upload_instructions_wechat" = "1、Please download the following sample picture and then share it to your WeChat circle of friends, upload the screenshot picture of the successful sharing to WeChat circle of friends, and the reward will release automatically after the our review and approval\n2、Rewards can be redeemed once a day";
+
+"share_upload_instructions_fackbook" = "1、Please download the sample image below and then share it to Facebook, upload the screenshot image of the successful sharing to Facebook, and the reward will be automatically received after our review and approval\n2、Rewards can be collected once a day";
+
+"download_image_share_them_with_friends" = "Download image to share with friends";
+"download_image_share_them_with_fackbook" = "Download image to share on Facebook";
+"long_press_to_save_the_picture" = "Long press to save the image";
+"scan_code_identification" = "Scan the code to identify";
+"sign_up_and_start_earning" = "Registration completed Start making money";
+"WeChat_moments_picture_review" ="WeChat friend circle picture review";
+"Facebook_moments_Picture_review" ="Facebook image review";
+"download" ="Download";
+"Wechat" = "WeChat Moments";
+"Facebook" = "Facebook";
+"after_integral" = "real time points：";
+"saved_successfully" = "Successfully saved";
+"save_failed" = "Failed to save";
+"picture_preview" = "Picture Preview";
+"save_picture" = "save Picture";
+"save_to_album" = "save into the album";
+"luck_draw" = "Luncy draw";
+"successfully_registered_to_receive" = "Register successfully to receive";
+"bind_bank_card_to_receive" = "Bind your bank card to receive";
+"download_app_and_log_in_to_get_it" = "Download APP and login to receive";
+"share_wechat_circle_of_friends_every_day" = "Daily WeChat friend circle posting";
+"share_Facebook_every_day" = "Daily Facebook posting";
+"receive_daily_recharge" = "Daily Top-up receive";
+"daily_effective_betting_collection" = "Daily active bets receive";
+"daily_platform_online_collection" = "Daily Platform Online receive";
+"promote_friends_to_receive" = "Promote friends to receive";
+"point_withdrawal_Failure_Return" = "Points withdrawal failure return";
+"name2" = "name";
+"condition_content" = "Condition content";
+"completion" = "Completion status";
+"whether_it_meets" = "Is it satisfied";
+"to_be_uploaded" = "Pending upload";
+"to_be_reviewed" = "Pending";
+"adopt" = "Passed";
+"refuse" = "Rejected";
+"upload_picture" = "upload image";
+"select_from_album" = "Select from album";
+"photograph" = "Take a photo";
+"cannot_use_camera" = "Camera cannot be used";
+"allow_access_to_camera" = "Please allow access to the camera in the iPhone's Settings-Privacy-Camera";
+"unable_to_access_album" = "Can't access album";
+"allow_access_to_photo_albums" = "Please allow access to the album in the iPhone's Settings-Privacy-Album";
+"uploading" = "uploading…";
+"upload_successful" = "Upload successfully";
+"level_1_friends" = "Level 1 friends";
+"level_2_friends" = "Level 2 friends";
+"level_3_friends" = "Level 3 friends";
+"level_4_friends" = "Level 4 friends";
+"level_5_friends" = "Level 5 friends";
+"signed_in_today_lucky_draw_chances" = "Signed in today +XXXX lucky draw chances";
+"no_promotion_friends_yet" = "No promotion friends yet";
+"no_point_data" = "No point data";
+"please_enter_the_correct_withdrawal_amount" = "Please enter the correct withdrawal amount";
+"exchange_succeeded" = "Exchange successfully";
+"transfer_certificate" = "Baucar pemindahan:";
+"transfer_Instructions" = "Sila muat naik tangkapan skrin bagi transaksi pemindahan yang berjaya";
+"transfer_not_img_tips" = "Sila muat naik invois";
+"sports" = "SPORT";
+"live_casino" = "LIVE CASINO";
+"esports" = "ESPORT";
+"lottery" = "LOTTERY";
+"slotgaming" = "SLOTGAMING";
+"fishing" = "FISHING";
+"cockfight" = "COCKFIGHT";
+"horse_racing" = "HORSE RACING";
+"coming_soon" = "Coming Soon";
+"vip" = "VIP";
+"vip_level" = "Tahap VIP";
+"vip_promotion" = "promosi VIP";
+"promotion_need" = "Keperluan kenaikan pangkat";
+"relegation_need" = "Keperluan penyingkiran";
+"turnover" = "perolehan";
+"receive_award" = "Terima anugerah";
+"received_successfully_need_to_complete" = "Untuk menerima berjaya, anda perlu melengkapkan XXXX kali pusing ganti";
+"daily_reward" = "Ganjaran harian";
+"promotion_reward" = "Ganjaran kenaikan pangkat";
+"vip_level_conditions_and_rewards" = "Syarat dan ganjaran tahap VIP";
+"promotion2" = "kenaikan pangkat";
+//"relegation" = "Penyingkiran";
+"promotion" = "Kenaikan Pangkat";
+"relegation" = "Penyingkiran";
+"daily" = "Setiap hari";
+"award" = "anugerah";
+"valid_turnover" = "Turnover yang sah";
+"promotion_conditions" = "1. Syarat promosi: Jika perolehan berkesan terkumpul (kira masa kempen bermula) mencapai keperluan tahap yang sepadan, anda boleh naik pangkat serta merta";
+"relegation_conditions" ="2. Syarat penyingkiran: Selepas ahli mencapai tahap VIP tertentu, pertaruhan perlu melengkapkan perolehan sah yang diperlukan untuk penyingkiran setiap 10 hari. Jika ahli dinaikkan pangkat dalam tempoh ini, keperluan penyingkiran akan dikira semula mengikut tahap baharu.";
+"downgrade_criteria" ="3. Standard penurunan taraf: Pertaruhan dalam masa 10 hari tanpa melengkapkan pusing ganti berkesan yang diperlukan untuk penyingkiran akan terus menjadi VIP1, dan ganjaran harian akan dilaksanakan mengikut tahap baharu selepas menurunkan taraf.";
+"daily_reward_conditions" = "4. Ganjaran Harian: Ganjaran diagihkan mengikut tahap VIP, yang boleh dituntut sekali sehari; anda boleh mengeluarkan wang tunai selepas melengkapkan keperluan perolehan XXXX-kali.";
+"promotion_reward_conditions" = "5. Ganjaran peningkatan: Ganjaran sekali akan diedarkan selepas melengkapkan naik taraf VIP, dan anda boleh mengeluarkan wang tunai selepas melengkapkan keperluan perolehan ZZZZ kali.";
+"kk_entertainment_conditions" = "6. %@ Entertainment berhak untuk tafsiran akhir aktiviti VIP";
+
+
+// MARK: - 我的
+"我的钱包" = "Dompet";
+"切换模式" = "suis mod";
+"当前等级" = "Tahap Semasa";
+"保级还需流水" = "Kepentingan arus tunai untuk terus hidup";
+"晋级还需流水" = "Kenaikan pangkat memerlukan sumber kewangan";
+"第一次设置登录密码时，原密码栏无需填写" = "Peringatan:Kata Launan Asal Tidak Perlu Diisi Untuk Tetapan Kata Laluan Pertama Kali.";
+
+// MARK: - 首页
+"未登录" = "Tidak log masuk";
+"维护中" = "Dalam penyelenggaraan";
+"privacy_security" = "Keselamatan Privasi";
+"protect_account_privacy" = "Lindungi Privasi Akaun";
+"优质服务" = "Perkhidmatan Berkualiti Tinggi";
+"encryption_anti_theft" = "Anti-Kecurian";
+"guaranteed_fund_security" = "Dana Adalah Selamat Dan Terjamin";
+"fast_deposit_withdrawal" = "Deposit Dan Pengeluaran Pantas";
+"easy_fast_topUp_deposit" = "Tambah Nilai Yang Mudah Dan Pantas";
+"7x24_hours_online_customer_service" = "Perkhidmatan Pelanggan 7x24 Jam";
+"highQuality_professional_services" = "Perkhidmatan Profesional Yang Berkualiti Tinggi Dan Bertimbang Rasa";
+"60秒" = "60 SAAT";
+"56家" = "56 individu";
+"70秒" = "70 SAAT";
+"20家" = "20 individu";
+"average_deposit_time" = "Purata Masa Deposit";
+"cooperative_payment_platform" = "Platform Pembayaran Koperasi";
+"average_withdrawal_time" = "Purata Masa Pengeluaran";
+"cooperative_gaming_platform" = "Platform Permainan  Koperasi";
+"deposit_method" = "Cara Deposit";
+"recharge_method" = "Kaedah cas semula";
+"contact_information" = "Perkhidmatan Pelanggan";
+"gaming_platform" = "Platform Permainan";
+"license" = "Lesen";
+
+// MARK: - 客服
+"complaint_dedicated_email" = "Peti surat khusus aduan：";
+"copy" = "Salinan";
+
+// MARK: - 活动
+"长期有效" = "Sah lama";
+"%@ 起" = "Bermula dari %@";
+"活动时间" = "Masa acara";
+"优惠详情" = "Butiran Promosi";
+"真人活动钱包" = "Dompet Kasino Langsung";
+"体育活动钱包" = "Dompet Sportsbook";
+"电竞活动钱包" = "Dompet Esports";
+"彩票活动钱包" = "Dompet Loteri";
+
+"online_recharge"  = "Isi Nilai Dalam Talian";
+"offline_recharge" = "Isi Nilai Secara Luring";
+"recharge_amount1"  = "Jumlah Nilai yang Diisi";
+"recharge_title" = "Isi Nilai";
+
+// MARK: - Storyborad Localize
+"Bj0-eM-YB7.text" = "Bank account number";
+"bank_Card_Number" = "Nombor kad bank:";
+"done" = "Done";
+"account_login" = "Log Masuk Akaun";
+"phone_login" = "Log Masuk Mudah Alih";
+"no_account" = "Tiada akaun?";
+"enter_verification_code" = "Sila masukkan kod pengesahan";
+"code" = "Kod Pengesahan";
+"do_not_add_zero_fist_in_phone_number" = "Sila jangan tambah 0 sebagai digit pertama nombor telefon.";
+"existing_account" = "Sudah ada akaun";
+"enter_valid_phone_number" = "Sila masukkan nombor telefon yang sah";
+"warm_reminder_registration" = "Ingat hangat: Anda boleh log masuk menggunakan kod pengesahan nombor telefon / kata laluan nombor telefon / kata laluan akaun";
+"congratulations_registration_successful" = "Tahniah, pendaftaran berjaya!";
+"go_to_game" = "Pergi ke permainan";
+"your_account" = "Akaun anda";
+"your_phone_number" = "Nombor telefon anda";
+"enter_member_account_number" = "Sila masukkan nombor akaun ahli anda";
+"lucky_wheel" = "Roda Keberuntungan";
+"888_waiting" = "$888 menanti anda!";
+"go_browse_first" = "Pergi jelajah dahulu";
+"continue_to_register" = "Teruskan dengan pendaftaran";
+// MARK: - 登录
+"验证码发送成功" = "Kod pengesahan berjaya dihantar";
+"发送验证码" = "Hantar kod pengesahan";
+"秒" = "s";
+"已有账号" = "Sudah ada akaun";
+"Login" = "Pergi log masuk";
+"恭喜您，注册成功！" = "Tahniah, pendaftaran berjaya!";
+"温馨提示：您可以使用手机号验证码/手机号密码/账号密码三种方式登录" = "Ingat hangat: Anda boleh log masuk menggunakan kod pengesahan nombor telefon / kata laluan nombor telefon / kata laluan akaun";
+"去游戏" = "Pergi ke permainan";
+"您的账号" = "Akaun anda";
+"您的手机号" = "Nombor telefon anda";
+"幸运转盘" = "Roda Keberuntungan";
+"$888等你来拿!" = "$888 menanti anda!";
+"先去逛逛" = "Pergi jelajah dahulu";
+"继续注册" = "Teruskan dengan pendaftaran";
+"account_login" = "Log Masuk Akaun";
+"手机登录" = "Log Masuk Mudah Alih";
+"用户名" = "Nama Pengguna";
+"密码" = "Kata Laluan";
+"login" = "Log Masuk";
+"forgot_password" = "Lupa Kata Laluan?";
+"没有账号？" = "Tiada akaun?";
+"register" = "Pergi ke Daftar";
+"电话号码" = "Nombor Telefon";
+"请输入验证码" = "Sila masukkan kod pengesahan";
+"理解注册" = "Fahami Pendaftaran";
+"注册" = "Daftar";
+"验证码" = "Kod Pengesahan";
+"请输入密码" = "Sila masukkan kata laluan";
+"立即注册" = "Daftar Sekarang";
+"请输入验证码" = "Sila masukkan kod pengesahan";
+"输入6-15位字母或数字密码" = "Masukkan kata laluan alphanumerik 6-15 aksara";
+"请输入正确手机号" = "Sila masukkan nombor telefon yang sah";
+"手机号首位请勿加0" = "Sila jangan tambah 0 sebagai digit pertama nombor telefon.";
+"mobile_phone_number_format_is_incorrect" = "Format no mbor mudah alih yang salah";
+"verification_code_must_be_6_digits" = "Kod pengesahan mestilah nombor 6 digit";
+"incorrect_format_of_mobile_number" = "Format nombor mudah alih yang salah";
+"verification_code_was_sent" = "Kod pengesahan telah dihantar";
+"none" = "tiada";
+"withdraw_reject" = "Pengeluaran pulangan";
+"agent_invite_Code"= "Kod Ejen";
+"payment_method_type" = "Kaedah";
+
+// MARK:  Third Party Games
+"tp_download_app" = "Muat turun aplikasi";
+"tp_Click_to_download" = "Klik sini untuk memuat turun";
+"tp_already_downloaded" = "Jika anda telah memuat turunnya, sila masukkan permainan dari aplikasi desktop";
+"tp_Account" = "akaun";
+"tp_change_game_login_password" = "Anda boleh menukar kata laluan log masuk permainan anda di sini";
+"tp_chang_your_password_first_time_login" = "Kata laluan mesti ditukar apabila log masuk buat kali pertama";
+"tp_Password" = "Kata laluan";
+"tp_change_password" = "Penukaran kata laluan";
+"tp_new_password_conditions" = " Kata laluan baharu mesti memenuhi syarat berikut
+1.Panjang kata laluan 6-17 huruf
+2.Mengandungi huruf besar dan huruf kecil
+3.Mengandungi sekurang-kurangnya satu nombor";
+"tp_new_password_conditions1" = "Panjang kata laluan 6-17 huruf";
+"tp_new_password_conditions3" = "Mengandungi sekurang-kurangnya satu nombor";
+"tp_score_up" = "Penambahan kredit";
+"tp_transfer_centre_wallet_to_game_wallet" = "Klik di sini untuk memindahkan baki dompet pusat ke dompet permainan";
+"tp_down_score" = "Pengeluaran kredit";
+"tp_transfer_game_wallet_to_centre_wallet" = "Klik sini untuk memindahkan baki walet permainan ke walet pusat";
+"tp_please_enter_password" = "Sila masukkan kata laluan";
+"tp_password_not_correct_format" = "Kata laluan yang anda masukkan adalah dalam format yang salah";
+"tp_password_has_been_changed" = "kata laluan anda telah ditukar";
+"tp_successfully_score_up" = "Penambahan kredit berjaya, xxx (jumlah) telah dipindahkan ke dompet permainan";
+"tp_successfully_down_score" = "Pengeluaran kredit berjaya, dan xxx (jumlah) telah dipindahkan ke dompet permainan.";
+"tp_balance_insufficient." = "Baki tidak mencukupi.";
+"tp_access_requires_download_3rd_party_app" = "Akses kepada permainan memerlukan muat turun apl pihak ke-3";
+"tp_centre_wallet_game_wallet" = "Dompet pusat >dompet permainan";
+"tp_game_wallet_centre_wallet" = "Dompet permainan> Dompet Pusat";
+"online_deposit_amount_validation" = "Jumlahnya hendaklah antara %d-%d";
+
+"please_enter_user_name"=               "សូមបញ្ចូលឈ្មោះអ្នកប្រើប្រាស់";
+"please_enter_sms_code"=                "បញ្ចូលលេខកូដផ្ទៀងផ្ទាត់ SMS";
+"please_enter_sms_code_must_6_digits"=  "លេខ​កូដ​ផ្ទៀងផ្ទាត់​ត្រូវ​តែ​មាន 6 ខ្ទង់";
+"please_enter_phone_number"=            "សូមបញ្ចូលលេខទូរស័ព្ទរបស់អ្នក។";
+"please_enter_correct_phone_number"=    "ទម្រង់លេខទូរសព្ទដៃមិនត្រឹមត្រូវ";
+"remember_password" = "Remember password";

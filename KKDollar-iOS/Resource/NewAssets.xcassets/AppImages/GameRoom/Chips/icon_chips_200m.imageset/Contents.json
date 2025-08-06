@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "icon_chips_200m@3x 1.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

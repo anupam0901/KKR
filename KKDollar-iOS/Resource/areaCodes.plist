@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>flag</key>
+		<string>Cambodia</string>
+		<key>en</key>
+		<string>Cambodia</string>
+		<key>zh-Hans</key>
+		<string>柬埔寨</string>
+		<key>areaCode</key>
+		<string>+855</string>
+	</dict>
+	<dict>
+		<key>flag</key>
+		<string>Malasia</string>
+		<key>en</key>
+		<string>Malasiya</string>
+		<key>zh-Hans</key>
+		<string>马来西亚</string>
+		<key>areaCode</key>
+		<string>+60</string>
+	</dict>
+	<dict>
+		<key>flag</key>
+		<string>Thailand</string>
+		<key>en</key>
+		<string>Thailand</string>
+		<key>zh-Hans</key>
+		<string>泰国</string>
+		<key>areaCode</key>
+		<string>+66</string>
+	</dict>
+	<dict>
+		<key>flag</key>
+		<string>China</string>
+		<key>en</key>
+		<string>China</string>
+		<key>zh-Hans</key>
+		<string>中国</string>
+		<key>areaCode</key>
+		<string>+86</string>
+	</dict>
+</array>
+</plist>

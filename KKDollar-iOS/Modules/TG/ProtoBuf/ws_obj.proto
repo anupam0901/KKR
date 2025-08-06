@@ -1,0 +1,737 @@
+syntax = "proto3";
+option swift_prefix = "PB";
+// --------------------
+// Basic Heartbeat
+// --------------------
+message Ping {
+  int64 timestamp = 1; // Client time in ms
+}
+  
+message Pong {
+  int64 reqestTimestamp = 1; // Client request time in ms
+  int64 receiveTimestamp = 2; // Time server receive the request
+  bool last = 3;
+}
+
+// ---------------------------- Language -----------------------------------
+message LangaugeRequest {
+  string language = 1;
+}
+ 
+message LanguageResponse {
+  string message = 1; // general BE response message
+}
+
+// ------------------------- Login ---------------------------------------
+// Request when:
+// 1. After user success logged-in
+// 2. On socket connected and user has token
+message LoginRequest {
+  string token = 1;
+}
+ 
+message LoginResponse {
+  string message = 1; // general BE response message
+}
+
+message SessionExpiredPush {
+  string message = 1; // general BE response message
+}
+
+
+// -------------------------- HOME API ------------------------------------
+// Get available TableCurrencyList
+// Request
+message TableCurrencyListRequest {
+  // No additional fields needed, merchentId already initiate with the socket connection
+}
+ 
+// Response
+message TableCurrency {
+  string currency = 1;             // e.g., "KHR"
+  double integrationRate = 2;     // e.g., 4000.0
+  string appIcon = 3;             // URL to mobile icon
+  string pcIcon = 4;              // URL to desktop icon
+  string name = 5;                // Lobby name (e.g., "Riel Lobby")
+}
+ 
+message TableCurrencyListResponse {
+  repeated TableCurrency tableCurrencyList = 1;
+}
+
+// --------------------------------------------
+// API: game/tg/getGameTableList?integration=1
+// --------------------------------------------
+ 
+// 1: List
+// Request
+message TableListRequest {
+  string currency = 1; // "USD", "KHR", optional, if FE not pass, BE response all
+}
+ 
+// Response
+message Resolution {
+  string roomName = 1;
+  string resolution = 2;
+}
+ 
+message TableInfo {
+  string name = 1;
+  int32 status = 2;
+  int32 sort = 3;
+ 
+  string appIcon = 4;
+  string pcIcon = 5;
+  string appIconThree = 6;
+  string pcIconThree = 7;
+ 
+  string videoType = 8;
+  string liveUrl = 9;
+ 
+  repeated Resolution resolutions = 10;
+  int32 placeId = 11;
+  int32 tableResultType = 12;
+}
+ 
+message GameTableStatus {
+  string bootNo = 1;
+  string roundNo = 2;
+  int32 betSecond = 3;
+  int32 calcSecond = 4;
+  int32 remainSecond = 5;
+  int32 status = 6;
+  int64 bettingStartTime = 7;
+}
+ 
+message HistoryItem {
+  string bootNo = 1;
+  string roundNo = 2;
+  string result = 3;
+}
+
+message TableStatistics {
+  int32 roundNum = 1;
+  int32 bankerNum = 2;
+  int32 playerNum = 3;
+  int32 tieNum = 4; // BC & DG
+  int32 bankerPairNum = 5;
+  int32 playerPairNum = 6;
+  int32 lucky6Num = 7;
+  int32 littleTigerNum = 8;
+  int32 bigTigerNum = 9;
+  int32 dragon7Num = 10;
+  int32 bear8Num = 11;
+  int32 contrastNum = 12;
+  int32 tigerNum = 13; // DG
+  int32 dragonNum = 14; // DG
+  int32 pairNum = 15; // DG
+}
+
+message UserPreference {
+  string currency = 1; // "USD", "KHR"
+  int32 userFreeStatus = 2;
+  int32 planId = 3; // user saved limitPlan on that table
+}
+ 
+message Table {
+  int32 tableId = 1;
+  string tableNo = 2;
+  TableInfo info = 3;
+  GameTableStatus gameTableStatus = 4;
+  repeated HistoryItem history = 5;
+  repeated string lobby = 6; // eg: "lobby": ["TG","Riel Lobby"]
+  TableStatistics tableStatistics = 7; // NEW field 16-07-25
+  int32 playType = 8; // NEW field 21-07-25
+  repeated UserPreference userPreference = 9; // if user login
+  string gameName = 10;
+  int32 gameId = 11;
+}
+ 
+message GameTableList {
+  string gameName = 1;
+  int32 gameId = 2;
+  repeated Table tables = 3;
+  
+}
+ 
+message TableListResponse {
+  repeated GameTableList tableListDatas = 1;
+}
+ 
+// 2: GameLimitDetails
+// Request
+message GameLimitDetailsRequest {
+  int32 gameId = 1;
+  string currency = 2;
+}
+
+// Response
+message LimitDetail {
+  string playId = 1;
+  string playName = 2;
+  double odds = 3;
+  double odds1 = 4;
+  double odds2 = 5;
+  double max = 6;
+  double min = 7;
+}
+
+message LimitPlan {
+  string name = 1;
+  int32 limitId = 2;
+  int32 status = 3;
+  int32 sort = 4;
+
+  repeated LimitDetail detailVoList = 5;
+}
+
+message Odds {
+  double banker = 1;
+  double bankerFree = 2;
+  double player = 3;
+  double tie = 4;
+  double bankerPair = 5;
+  double playerPair = 6;
+ 
+  double lucky6_1 = 7;
+  double lucky6_2 = 8;
+ 
+  double smallTiger = 9;
+  double bigTiger = 10;
+  double dragon7 = 11;
+  double bear8 = 12;
+ 
+  double contrast1 = 13;
+  double contrast2 = 14;
+  double contrast3 = 15;
+ 
+  double dragon = 16;
+  double tiger = 17;
+  double pair = 18;
+  double flushPair = 19;
+  int32 playType = 20;
+}
+
+message GameLimitDetail {
+  string gameName = 1;
+  int32 gameId = 2;
+  string currency = 3;
+
+  repeated LimitPlan limitPlanVoList = 4;
+  int32 autoQuitNum = 5;
+  repeated Odds odds = 6;
+}
+
+message GameLimitDetailsResponse {
+  repeated GameLimitDetail gameLimitDetails = 1;
+}
+ 
+// --------------------------------------------
+// API: game/tg/GenSig/getGenSig
+// --------------------------------------------
+ 
+// Request
+message UserSignatureRequest {
+  // No additional fields needed; requestId + timestamp are in the envelope
+}
+ 
+// Response
+message UserSignatureResponse {
+  string userSig = 1;
+  uint32 sdkAppId = 2;
+}
+ 
+// ----------------------------
+// API: game/tg/user/balance
+// ----------------------------
+ 
+// Request
+message UserBalanceRequest {
+  string currency = 1; // e.g., "KHR", "USD"
+}
+ 
+// Response
+message UserBalanceResponse {
+  double balance = 1;
+  string symbol = 2;    // e.g., "$", "៛"
+  string currency = 3;  // e.g., "KHR"
+}
+
+// -------------------------------------------------
+// API: game/tg/game/kk/memberInfoGameLimitPlan/info
+//--------------------------------------------------
+// call on demand, after user login
+message UserPreferenceRequest {
+  string currency = 1; // "USD", "KHR"
+  string tableNo = 2; //
+  int32 placeId = 3;
+  int32 gameId = 4;
+}
+
+message UserPreferenceResponse {
+  string currency = 1; // "USD", "KHR"
+  string tableNo = 2;
+  int32 userFreeStatus = 3;
+  int32 planId = 4; // user saved limitPlan on that table
+}
+
+// --------------------------------------------------
+// API: game/tg/game/kk/memberInfoGameLimitPlan/save
+// API: game/tg/bac/change/freeStatus
+// --------------------------------------------------
+message SaveUserPreferenceRequest {
+  string currency = 1; // "USD", "KHR"
+  string tableNo = 2;
+  optional int32 planId = 3;
+  optional int32 freeStatus = 4;
+  int32 placeId = 5;
+  int32 gameId = 6;
+}
+// Re-use UserPreferenceResponse for this response
+
+// -----------------------------------------Game API -------------------------------------
+// --------------------
+// Betting Action
+// --------------------
+message BetDetail {
+  string betCode = 1;
+  double betMoney = 2;
+}
+ 
+message PlaceBetRequest {
+  repeated BetDetail betDetailList = 1;
+  string bootNo = 2;
+  int32 freeStatus = 3;
+  string groupNo = 4;
+  string roundNo = 5;
+  string secondCurrency = 6;
+}
+ 
+message PlaceBetResponse {
+   double userMoney = 1;
+}
+ 
+// ----------------------
+// General Error Response
+// ----------------------
+message ErrorResponse {
+  int32 code = 1;               // non-zero code (e.g., 1001 = "Insufficient Balance")
+  string message = 2;           // error description
+}
+
+// -----------------------------
+// API: game/tg/enterTableGroup
+// -----------------------------
+ 
+// Request
+message TableGroupRequest {
+  int32 gameId = 1;
+  int32 placeId = 2;
+  string tableNo = 3;
+  string currency = 4; // e.g., "KHR", "USD"
+}
+ 
+// Response
+message GroupUser {
+  int32 userId = 1;
+  string username = 2;
+  string nickname = 3;
+  string headImgUrl = 4;
+  string seatNo = 5;
+}
+ 
+message TableGroupResponse {
+  int32 groupId = 1;
+  string groupNo = 2;
+  string seatNo = 3;
+ 
+  repeated GroupUser groupUsers = 4;
+}
+ 
+// ---------------------------------
+// API: game/tg/getChips?secondCurrency=XX
+// ----------------------------------
+ 
+// Request
+message ChipRequest {
+  string currency = 1; // "USD", "THB", "KHR", etc.
+}
+ 
+// Response
+message ChipResponse {
+  repeated int32 chips = 1; // use repeated integers instead of comma-separated string, is it ok?
+}
+ 
+// ----------------------------------
+// API: game/tg/getTableBetInfo?groupNo=2-101-mb512-10&secondCurrency=XX
+// ----------------------------------
+ 
+// Request
+message TableBetInfoRequest {
+  string groupNo = 1;
+  string currency = 2; // e.g., "USD", "KHR", "THB"
+}
+ 
+// Response
+// Represents a single bet record
+message TableBetRecord {
+  int64 userId = 1;
+  string username = 2;
+  string currency = 3;
+  string symbol = 4;
+  string seatNo = 5;
+  bool self = 6;
+ 
+  map<string, double> betDetails = 7; // "betDetails": { "1": 2000.000000, "4": 1000.000000 }
+}
+ 
+message TableBetInfoResponse {
+  repeated  TableBetRecord betRecordVos = 1;
+}
+ 
+// -----------------------------------
+// API: game/tg/findBetList?pageSize=10&...
+// -----------------------------------
+ 
+// Request
+message BetHistoryRequest {
+  int32 pageSize = 1;
+  int32 pageNum = 2;
+ 
+  string startDate = 3; // e.g., "2025-07-03+00:00:00"
+  string endDate = 4;   // e.g., "2025-07-03+23:59:59"
+ 
+  string gameId = 5;     // optional, "" means all
+  string tableNo = 6;    // optional
+  int32 status = 7;      // -1 means all
+  string currency = 8;   // optional
+  string timeZone = 9; // e.g., "Asia/Phnom_Penh", "UTC+7"
+}
+ 
+// Response
+message BetHistoryItem {
+  int32 gameId = 1;
+  string gameName = 2;
+  string tableNo = 3;
+  string bootNo = 4;
+  string roundNo = 5;
+  string calcTime = 6;
+  string betTime = 7;
+  int32 status = 8;
+  double betMoney = 9;
+  double betValidMoney = 10;
+  double winLossMoney = 11;
+}
+ 
+message PageResult {
+  int32 pageSize = 1;
+  int32 currPage = 2;
+  int32 totalPage = 3;
+  int32 count = 4;
+  repeated BetHistoryItem data = 5;
+}
+ 
+message BetTotalSummary {
+  double betMoney = 1;
+  double validBetMoney = 2;
+  double winLossMoney = 3;
+}
+ 
+message BetHistoryResponse {
+  PageResult pageResult = 1;
+  BetTotalSummary subBetTotal = 2;
+  BetTotalSummary betTotal = 3;
+}
+ 
+// --------------------------------------------
+// API: game/tg/accountChange/accountChangeList
+// --------------------------------------------
+ 
+// Request
+message AccountChangeRequest {
+  int32 pageSize = 1;
+  int32 pageNum = 2;
+ 
+  string startTime = 3; // e.g., "2025-07-03 00:00:00"
+  string endTime = 4;   // e.g., "2025-07-03 23:59:59"
+  string timeZone = 5; // e.g., "Asia/Phnom_Penh", "UTC+7"
+}
+ 
+// Response
+message AccountChangeItem {
+  string datetime = 1;
+  double amount = 2;
+  double amountAfter = 3;
+  string typeStr = 4;
+  string currency = 5;
+}
+ 
+message AccountChangeResponse {
+  int32 count = 1;
+  int32 code = 2;
+  repeated AccountChangeItem data = 3;
+}
+ 
+// -----------------------
+// API: game/tg/saveChips
+// -----------------------
+ 
+// Request
+message SaveChipsRequest {
+  repeated int32 chipsList = 1;
+  string currency = 2; // e.g., "USD", "KHR", "THB"
+}
+ 
+// Response
+message SaveChipResponse {
+  repeated int32 chips = 1;
+}
+ 
+// ------------------------------------------------
+// API: game/tg/getRuleImage?gameId=102&playType=1
+// ------------------------------------------------
+ 
+// Request
+message RuleImageRequest {
+  int32 gameId = 1;
+  int32 playType = 2;
+  string platform = 3; // window, mobile, h5
+}
+ 
+// Response
+message RuleImageResponse {
+  string message = 1; // URL to rule image
+}
+ 
+// ---------------------------
+//  NEW - USER EXIT THE TABLE
+// ---------------------------
+ 
+// Request
+message ExitTableRequest {
+  int32 gameId = 1;
+  int32 placeId = 2;
+  string tableNo = 3;
+  string currency = 4; // e.g., "USD", "KHR", "THB"
+}
+ 
+// Response
+message ExitTableResponse {
+  string message = 1; // general message like OK
+}
+
+// ------------------------------------------- PUSH Message --------------------------------------
+// Note: suffix with Push to identify push message from the server
+// "type": "table_info"
+message TableInfoPush {
+  int32 placeId = 1;
+  int32 gameId = 2;
+  string gameName = 3;
+  string tableNo = 4;
+  string bootNo = 5; // existing is string example "bootNo": "10875"
+  string roundNo = 6;
+  int32 betSecond = 7;
+  int32 calcSecond = 8;
+  int32 status = 9;
+  int32 tableOnlineStatus = 10;
+}
+ 
+// "type": "money"
+message UserMoneyPush {
+  int32 userId = 1;
+  double userMoney = 2;
+}
+ 
+// "type": "bet_pot"
+message BetPotDetail {
+  string location = 1; // the existing message is string example "location": "4"
+  int32 potCount = 2;
+  double potMoney = 3;
+  string potMoneyDisplay = 4;
+}
+ 
+message BetPotPush {
+  int32 placeId = 1;
+  int32 gameId = 2;
+  string tableNo = 3;
+  string bootNo = 4;
+  string roundNo = 5;
+  repeated BetPotDetail betPotDetailVos = 6;
+}
+ 
+// "type": "card"
+message CardPush {
+  int32 placeId = 1;
+  int32 gameId = 2;
+  string gameName = 3;
+  string tableNo = 4;
+  string bootNo = 5;
+  string roundNo = 6;
+  string location = 7;      // e.g., "player1", "banker"
+  int32 point = 8;
+  string result = 9;
+  bool isFirst = 10;
+}
+ 
+// "type": "add_card"
+message AddCardPush {
+  int32 placeId = 1;
+  int32 gameId = 2;
+  string gameName = 3;
+  string tableNo = 4;
+  string bootNo = 5;
+  string roundNo = 6;
+  string location = 7;     // "banker", "player"
+  bool isFirst = 8;
+}
+ 
+// "type": "round_result"
+message RoundResultPush {
+  int32 placeId = 1;
+  int32 gameId = 2;
+  string gameName = 3;
+  string tableNo = 4;
+  string bootNo = 5;
+  string roundNo = 6;
+  string player1 = 7;
+  string player2 = 8;
+  string player3 = 9; // if add card
+  int32 playerPoint = 10;
+  string banker1 = 11;
+  string banker2 = 12;
+  string banker3 = 13; // if add card
+  int32 bankerPoint = 14;
+  // DG game
+  string dragon1 = 15;
+  string tiger1 = 16;
+  int32 dragonPoint = 17;
+  int32 tigerPoint = 18;
+  // DG end
+  string result = 19;       // e.g., "4"
+}
+ 
+// "type": "payoff"
+message PayoffPush {
+  int32 placeId = 1;
+  int32 gameId = 2;
+  string tableNo = 3;
+  string bootNo = 4;
+  string roundNo = 5;
+  int32 groupId = 6;
+  int32 userId = 7;
+  string username = 8;
+  int32 merchantId = 9;
+  string currency = 10;
+  string secondCurrency = 11;
+  double totalBetMoney = 12;
+  double totalPayoffMoney = 13;
+  double integrationRate = 14; // exchange rate?
+}
+ 
+// "type": "round_num"
+message RoundNumPush {
+  int32 placeId = 1;
+  int32 gameId = 2;
+  string tableNo = 3;
+  int32 roundNum = 4;
+  int32 bankerNum = 5;
+  int32 playerNum = 6;
+  int32 tieNum = 7; // BC & DG
+  int32 bankerPairNum = 8;
+  int32 playerPairNum = 9;
+  int32 lucky6Num = 10;
+  int32 littleTigerNum = 11;
+  int32 bigTigerNum = 12;
+  int32 dragon7Num = 13;
+  int32 bear8Num = 14;
+  int32 contrastNum = 15;
+  int32 tigerNum = 16; // DG
+  int32 dragonNum = 17; // DG
+  int32 pairNum = 18; // DG
+}
+ 
+// "type": "table_added"
+message GameTableAdded {
+  string gameName = 1;
+  int32 gameId = 2;
+  Table table = 3; // existing Table structure on homepage
+}
+  
+message TableAddedPush {
+  GameTableAdded tableData = 1;
+}
+
+// ----------------------------------------- Request - Response ----------------------------------------
+// ClientRequest
+message ClientRequest {
+  string requestId = 1;         // Unique per request
+  string type = 2;              // e.g., "place_bet", "ping"
+  oneof payload {
+    Ping ping = 3; // type = "ping" 
+    PlaceBetRequest placeBet = 4; // type = "place_bet"
+    LoginRequest login = 5; // type = "login"
+
+    TableGroupRequest tableGroup = 6; // type = "table_group" 
+    ChipRequest getChips = 7; // type = "get_chips"
+    BetHistoryRequest betHistory = 8; // type = "bet_history" 
+    AccountChangeRequest accountChange = 9; // type = "account_change"
+    SaveChipsRequest saveChips = 10; // type = "save_chips"
+    RuleImageRequest ruleImage = 11; // type = "rule_image"
+    ExitTableRequest exitTable = 12; // type = "exit_table"
+
+    TableListRequest tableList = 13; // type = "table_list"
+    GameLimitDetailsRequest gameLimitDetails = 14; // type = "limit_details"
+    UserSignatureRequest userSinature = 15; // type = "user_signature"
+    UserBalanceRequest userBalance = 16; // type = "user_balance"
+
+    LangaugeRequest language = 17; // type = "language"
+    TableBetInfoRequest tableBetInfo = 18; // type= "table_bet"
+    TableCurrencyListRequest tableCurrencyList = 19; // type = "currency_list"
+    UserPreferenceRequest userPreference = 20; // type = "user_preference"
+    SaveUserPreferenceRequest saveUserPreference = 21; // type = "save_preference"
+  }
+}
+ 
+// ServerResponse
+message ServerResponse {
+  int32 code = 1;
+  string requestId = 2;
+  string type = 3;
+  int64 timestamp = 4;
+  oneof payload {
+    Pong pong = 5; // type = "ping"
+    PlaceBetResponse placeBet = 6; // type = "place_bet"
+    ErrorResponse error = 7;    // optional if code != 0
+
+    TableInfoPush tableInfo = 8; // type = "table_info"
+    UserMoneyPush userMoney = 9; // type = "money" 
+    BetPotPush betPot = 10; // type = "bet_pot" 
+    CardPush card = 11; // type = "card" 
+    AddCardPush addCard = 12; // type = "add_card" 
+    RoundResultPush roundResult = 13; // type = "round_result" 
+    PayoffPush payoff = 14; // type = "payoff" 
+    RoundNumPush roundNum = 15; // type = "round_num"
+    TableAddedPush tableAdded = 16; // type = "table_added"
+
+    TableGroupResponse tableGroup = 17; // type = "table_group" 
+    ChipResponse chips = 18; // type = "get_chips"
+    BetHistoryResponse betHistory = 19; // type = "bet_history" 
+    AccountChangeResponse accountChange = 20; // type = "account_change"
+    SaveChipResponse saveChips = 21; // type = "save_chips"
+    RuleImageResponse ruleImage = 22; // type = "rule_image" 
+    ExitTableResponse exitTable = 23; // type = "exit_table"
+
+    TableListResponse tableList = 24; // type = "table_list"
+    GameLimitDetailsResponse gameLimitDetails = 25; // type = "limit_details"
+    UserSignatureResponse userSignature = 26; // type = "user_signature"
+    UserBalanceResponse userBalance = 27; // type = "user_balance"
+
+    LoginResponse login = 28; // type = "login"
+    SessionExpiredPush sessionExpired = 29; // type = "session_expired"
+
+    LanguageResponse language = 30; // type = "language"
+    TableBetInfoResponse tableBetInfo = 31; // type= "table_bet"
+    TableCurrencyListResponse tableCurrencyList = 32; // type = "currency_list"
+    UserPreferenceResponse userPreference = 33; // type = "user_preference"
+  }
+}
